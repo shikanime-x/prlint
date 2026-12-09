@@ -61,7 +61,7 @@ jobs:
         with:
           github-token: ${{ steps.createGithubAppToken.outputs.token || secrets.GITHUB_TOKEN }}
       - id: direnv
-        uses: shikanime-studio/actions/direnv@v9
+        uses: shikanime-studio/actions/direnv@ac9060c2c645f51ed2cebf86adca71f1d4611c96 # v9
       - name: Run flake check
         run: nix flake check --accept-flake-config --no-pure-eval --system "${{ matrix.system }}"
         shell: bash
@@ -106,7 +106,7 @@ jobs:
         with:
           github-token: ${{ steps.createGithubAppToken.outputs.token || secrets.GITHUB_TOKEN }}
       - id: direnv
-        uses: shikanime-studio/actions/direnv@v9
+        uses: shikanime-studio/actions/direnv@ac9060c2c645f51ed2cebf86adca71f1d4611c96 # v9
       - uses: shikanime-studio/actions/nix/integration@v9
         with:
           name: ${{ matrix.name }}
