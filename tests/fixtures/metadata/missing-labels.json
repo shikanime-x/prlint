@@ -1,0 +1,22 @@
+{
+  "additions": 0,
+  "base": {
+    "name": "feat/input-adapter",
+    "sha": "a9c04bd3f7f0cfacc24280ac5deb85312dae9e3"
+  },
+  "body": "",
+  "changed_files": 1,
+  "closing_issues": [4],
+  "commit_subjects": ["Add the metadata rules"],
+  "deletions": 0,
+  "draft": false,
+  "head": {
+    "name": "feat/metadata-rules",
+    "sha": "5b0e4c7d9a1f3b2c8e6d4a0f1b3c5d7e9f2a4b6c"
+  },
+  "number": 19,
+  "org_template": null,
+  "repo": "shikanime-x/prlint",
+  "template": "",
+  "title": "Add the metadata rules"
+}
