@@ -4,7 +4,7 @@
     "name": "feat/input-adapter",
     "sha": "a9c04bd3f7f0cfacc24280ac5deb85312dae9e3"
   },
-  "body": "# Why\n\nIssue 4 asks for the metadata half of the policy.\n\n## What\n\n- Add the metadata rules\n\n## Verification\n\n- `cargo test`\n\n## References\n\nRelated: https://github.com/shikanime-x/prlint/issues/4\n",
+  "body": "# Why\n\nIssue 4 asks for the metadata half of the policy.\n\n## What\n\n- Add the metadata rules\n\n## Verification\n\n- `cargo test`: 24 passed, 0 failed\n\n## References\n\nRelated: https://github.com/shikanime-x/prlint/issues/4\n",
   "changed_files": 65,
   "closing_issues": [],
   "commit_subjects": ["Add the metadata rules"],

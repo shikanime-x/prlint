@@ -1,0 +1,12 @@
+metadata/title/pattern: title "feat: add the reporters, the GitHub Action and the container image" does not match the pattern "^[A-Z].*[^.]$"
+metadata/title/forbid-prefix: title "feat: add the reporters, the GitHub Action and the container image" matches the forbidden prefix pattern "^(feat|fix|chore|docs|refactor|test|ci|build|perf|revert)(\\([^)]*\\))?!?:"
+metadata/title/matches-commit-subject: title "feat: add the reporters, the GitHub Action and the container image" differs from the commit subject "Add the reporters, the GitHub Action and the container image"
+metadata/labels/required: none of the required labels is present: bug, enhancement, documentation
+metadata/size/max-files: 65 files changed, the limit is 64
+metadata/size/max-additions: 1501 lines added, the limit is 1500
+metadata/size/max-deletions: 1501 lines deleted, the limit is 1500
+metadata/issue/required: no issue is closed by the pull request
+body/sections/missing pull_request_body.md:9: section `Verification` is missing: the template requires `## Verification`
+body/sections/empty pull_request_body.md:1: section `Why: 100% done, or not` is empty: HTML comments and the template placeholder do not count
+body/sections/min-length pull_request_body.md:5: section `What` holds 5 characters, the minimum is 20
+body/sections/min-length pull_request_body.md:9: section `References` holds 1 characters, the minimum is 10

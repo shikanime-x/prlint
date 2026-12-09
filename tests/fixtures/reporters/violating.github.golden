@@ -1,0 +1,12 @@
+::error title=metadata/title/pattern::title "feat%3A add the reporters%2C the GitHub Action and the container image" does not match the pattern "^[A-Z].*[^.]$"
+::error title=metadata/title/forbid-prefix::title "feat%3A add the reporters%2C the GitHub Action and the container image" matches the forbidden prefix pattern "^(feat|fix|chore|docs|refactor|test|ci|build|perf|revert)(\\([^)]*\\))?!?%3A"
+::error title=metadata/title/matches-commit-subject::title "feat%3A add the reporters%2C the GitHub Action and the container image" differs from the commit subject "Add the reporters%2C the GitHub Action and the container image"
+::error title=metadata/labels/required::none of the required labels is present%3A bug%2C enhancement%2C documentation
+::error title=metadata/size/max-files::65 files changed%2C the limit is 64
+::error title=metadata/size/max-additions::1501 lines added%2C the limit is 1500
+::error title=metadata/size/max-deletions::1501 lines deleted%2C the limit is 1500
+::error title=metadata/issue/required::no issue is closed by the pull request
+::error title=body/sections/missing::pull_request_body.md:9: section `Verification` is missing%3A the template requires `## Verification`
+::error title=body/sections/empty::pull_request_body.md:1: section `Why%3A 100%25 done%2C or not` is empty%3A HTML comments and the template placeholder do not count
+::error title=body/sections/min-length::pull_request_body.md:5: section `What` holds 5 characters%2C the minimum is 20
+::error title=body/sections/min-length::pull_request_body.md:9: section `References` holds 1 characters%2C the minimum is 10

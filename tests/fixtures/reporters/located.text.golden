@@ -1,0 +1,1 @@
+metadata/title/pattern docs/notes: a, 100%.md:3: title "a: b, c%" does not match the pattern "^[A-Z]"

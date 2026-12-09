@@ -1,13 +1,14 @@
 use std::fs;
+use std::io::{self, Read};
 use std::path::{Path, PathBuf};
 use std::process::ExitCode;
 
-use clap::{Parser, Subcommand, ValueEnum};
+use clap::{Parser, Subcommand};
+use prlint::body;
 use prlint::config::Policy;
-use prlint::finding::Finding;
-use prlint::github::{GitHub, PullRequest, Ref, event_target};
+use prlint::github::{GitHub, PullRequest, event_target};
 use prlint::metadata;
-use serde::Deserialize;
+use prlint::report::Format;
 
 #[derive(Parser)]
 #[command(
@@ -29,7 +30,7 @@ enum Command {
         #[arg(
             long,
             value_name = "PATH",
-            help = "Pull request model as printed by `prlint fetch`"
+            help = "Pull request model as printed by `prlint fetch`, or `-` for standard input"
         )]
         input: Option<PathBuf>,
         #[arg(long, value_enum, value_name = "FORMAT", default_value_t = Format::Text)]
@@ -61,40 +62,6 @@ enum Command {
     },
 }
 
-#[derive(Clone, Copy, ValueEnum)]
-enum Format {
-    Text,
-    Json,
-    Github,
-}
-
-#[derive(Deserialize)]
-#[serde(deny_unknown_fields)]
-struct Input {
-    repo: String,
-    number: u64,
-    title: String,
-    body: String,
-    labels: Vec<String>,
-    draft: bool,
-    base: InputRef,
-    head: InputRef,
-    additions: u32,
-    deletions: u32,
-    changed_files: u32,
-    commit_subjects: Vec<String>,
-    closing_issues: Vec<u64>,
-    template: String,
-    org_template: Option<String>,
-}
-
-#[derive(Deserialize)]
-#[serde(deny_unknown_fields)]
-struct InputRef {
-    name: String,
-    sha: String,
-}
-
 impl Cli {
     fn run(self) -> Result<ExitCode, String> {
         match self.command {
@@ -109,9 +76,12 @@ impl Cli {
                     return Ok(ExitCode::SUCCESS);
                 };
                 let pull_request = read_pull_request(&input)?;
-                let findings = metadata::lint(&policy.metadata, &pull_request)
+                let mut findings = metadata::lint(&policy.metadata, &pull_request)
                     .map_err(|error| error.to_string())?;
-                report(&findings, format);
+                if has_template(&pull_request) {
+                    findings.extend(body::lint(&policy.body, &pull_request));
+                }
+                print!("{}", format.report(&findings));
                 Ok(if findings.is_empty() {
                     ExitCode::SUCCESS
                 } else {
@@ -144,46 +114,33 @@ impl Cli {
 }
 
 fn read_pull_request(path: &Path) -> Result<PullRequest, String> {
-    let file = path.display().to_string();
-    let text = fs::read_to_string(path)
-        .map_err(|source| format!("cannot read input file {file}: {source}"))?;
+    let (file, text) = if path == Path::new("-") {
+        let mut text = String::new();
+        io::stdin()
+            .read_to_string(&mut text)
+            .map_err(|source| format!("cannot read standard input: {source}"))?;
+        ("<stdin>".to_string(), text)
+    } else {
+        let file = path.display().to_string();
+        let text = fs::read_to_string(path)
+            .map_err(|source| format!("cannot read input file {file}: {source}"))?;
+        (file, text)
+    };
     let value = serde_json::from_str::<serde_json::Value>(&text)
         .map_err(|error| format!("{file}: $: {error}"))?;
-    let input: Input = serde_path_to_error::deserialize(value).map_err(|error| {
+    serde_path_to_error::deserialize(value).map_err(|error| {
         let message = error.inner().to_string();
         format!("{file}: {}: {message}", input_path(error.path(), &message))
-    })?;
-    let InputRef {
-        name: base,
-        sha: base_sha,
-    } = input.base;
-    let InputRef {
-        name: head,
-        sha: head_sha,
-    } = input.head;
-    Ok(PullRequest {
-        repo: input.repo,
-        number: input.number,
-        title: input.title,
-        body: input.body,
-        labels: input.labels,
-        draft: input.draft,
-        base: Ref {
-            name: base,
-            sha: base_sha,
-        },
-        head: Ref {
-            name: head,
-            sha: head_sha,
-        },
-        additions: input.additions,
-        deletions: input.deletions,
-        changed_files: input.changed_files,
-        commit_subjects: input.commit_subjects,
-        closing_issues: input.closing_issues,
-        template: input.template,
-        org_template: input.org_template,
     })
+}
+
+fn has_template(pull_request: &PullRequest) -> bool {
+    [
+        &pull_request.template,
+        pull_request.org_template.as_deref().unwrap_or(""),
+    ]
+    .iter()
+    .any(|template| !template.trim().is_empty())
 }
 
 fn input_path(path: &serde_path_to_error::Path, message: &str) -> String {
@@ -198,63 +155,6 @@ fn input_path(path: &serde_path_to_error::Path, message: &str) -> String {
         (false, None) => format!("$.{path}"),
         (false, Some(field)) => format!("$.{path}.{field}"),
     }
-}
-
-fn report(findings: &[Finding], format: Format) {
-    match format {
-        Format::Text if findings.is_empty() => println!("ok: no findings"),
-        Format::Text => {
-            for Finding {
-                rule,
-                message,
-                location,
-            } in findings
-            {
-                match location {
-                    Some(location) => {
-                        println!("{rule} {}:{}: {message}", location.file, location.line)
-                    }
-                    None => println!("{rule}: {message}"),
-                }
-            }
-        }
-        Format::Json => {
-            let json = serde_json::to_string(findings).expect("a finding serializes");
-            println!("{json}");
-        }
-        Format::Github => {
-            for Finding {
-                rule,
-                message,
-                location,
-            } in findings
-            {
-                let mut command = "::error".to_string();
-                if let Some(location) = location {
-                    command.push_str(&format!(
-                        ",file={},line={}",
-                        command_value(&location.file),
-                        location.line
-                    ));
-                }
-                command.push_str(&format!(
-                    " title={}::{}",
-                    command_value(rule),
-                    command_value(message)
-                ));
-                println!("{command}");
-            }
-        }
-    }
-}
-
-fn command_value(value: &str) -> String {
-    value
-        .replace('%', "%25")
-        .replace('\r', "%0D")
-        .replace('\n', "%0A")
-        .replace(':', "%3A")
-        .replace(',', "%2C")
 }
 
 fn main() -> ExitCode {

@@ -1,0 +1,1 @@
+[{"rule":"metadata/title/pattern","message":"title \"a: b, c%\" does not match the pattern \"^[A-Z]\"","location":{"file":"docs/notes: a, 100%.md","line":3}}]

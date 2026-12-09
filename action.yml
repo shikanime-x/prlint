@@ -1,0 +1,19 @@
+name: PR lint
+description: Lint the pull request of the event against a prlint.hujson policy
+inputs:
+  config:
+    description: Path to the policy file, relative to the repository root
+    default: prlint.hujson
+  format:
+    description: Reporter for the findings (text, json or github)
+    default: github
+outputs:
+  findings:
+    description: The findings as a JSON array, [] when the pull request passes
+runs:
+  using: docker
+  image: docker://ghcr.io/shikanime-x/prlint:v0
+  env:
+    GITHUB_TOKEN: ${{ github.token }}
+    INPUT_CONFIG: ${{ inputs.config }}
+    INPUT_FORMAT: ${{ inputs.format }}

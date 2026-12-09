@@ -1,0 +1,25 @@
+{
+  "additions": 1501,
+  "base": {
+    "name": "feat/input-adapter",
+    "sha": "a9c04bd3f7f0cfacc24280ac5deb85312dae9e3"
+  },
+  "body": "# Why: 100% done, or not\n\n\u003c!-- copied: the drift, risk, or pain this closes. --\u003e\n\n## What\n\nshort\n\n## References\n\nx\n",
+  "changed_files": 65,
+  "closing_issues": [],
+  "commit_subjects": [
+    "Add the reporters, the GitHub Action and the container image"
+  ],
+  "deletions": 1501,
+  "draft": false,
+  "head": {
+    "name": "feat/metadata-rules",
+    "sha": "5b0e4c7d9a1f3b2c8e6d4a0f1b3c5d7e9f2a4b6c"
+  },
+  "labels": ["wip", "hold"],
+  "number": 20,
+  "org_template": null,
+  "repo": "shikanime-x/prlint",
+  "template": "# Why: 100% done, or not\n\n\u003c!-- Why now: the drift, risk, or pain this closes. --\u003e\n\n## What\n\n\u003c!-- One-line summary, then bullet the delivered scope. --\u003e\n\n## Verification\n\n\u003c!-- How this was proven. --\u003e\n\n## References\n\nRelated: \u003c!-- full issue URL --\u003e\n",
+  "title": "feat: add the reporters, the GitHub Action and the container image"
+}
