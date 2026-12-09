@@ -95,6 +95,8 @@ its path.
   `org` always uses the org default.
 - `body.sections.min-length`: minimum number of characters each body
   section must hold below its heading, keyed by the section heading.
+- A heading the template does not have is reported as
+  `body/sections/unexpected`; this is the default behaviour, no policy key.
 
 The required body sections are the headings of the pull request template
 itself, verbatim and in order; `body.sections.min-length` only sets how much

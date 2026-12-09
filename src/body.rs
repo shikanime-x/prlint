@@ -53,11 +53,19 @@ pub fn lint(policy: &Body, pull_request: &PullRequest) -> Vec<Finding> {
             None,
         )];
     }
-    let outline = sections(&pull_request.body, |heading| {
+    let deepest = required
+        .iter()
+        .map(|section| section.heading.level)
+        .max()
+        .unwrap_or(0);
+    let required_heading = |heading: &Heading| {
         required
             .iter()
             .any(|section| section.heading.marked() == heading.marked())
-    });
+    };
+    let is_section = |heading: &Heading| heading.level <= deepest;
+    let mut outline = sections(&pull_request.body, is_section);
+    outline.retain(|section| is_section(&section.heading));
     let mut findings = Vec::new();
     let mut present: Vec<Option<usize>> = Vec::with_capacity(required.len());
     let mut cursor = 0;
@@ -135,6 +143,18 @@ pub fn lint(policy: &Body, pull_request: &PullRequest) -> Vec<Finding> {
             ));
         }
     }
+    findings.extend(
+        outline
+            .iter()
+            .filter(|found| !required_heading(&found.heading))
+            .map(|found| {
+                finding(
+                    "body/sections/unexpected",
+                    format!("heading `{}` is not in the template", found.heading.text),
+                    Some(found.heading.line),
+                )
+            }),
+    );
     findings
 }
 

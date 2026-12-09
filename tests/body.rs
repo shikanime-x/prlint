@@ -135,11 +135,18 @@ fn renamed_section_is_reported_as_missing_at_its_line() {
 
     assert_eq!(
         findings,
-        [(
-            "body/sections/missing".to_string(),
-            "section `What` is missing: the template requires `## What`".to_string(),
-            Some(5),
-        )]
+        [
+            (
+                "body/sections/missing".to_string(),
+                "section `What` is missing: the template requires `## What`".to_string(),
+                Some(5),
+            ),
+            (
+                "body/sections/unexpected".to_string(),
+                "heading `What changed` is not in the template".to_string(),
+                Some(5),
+            ),
+        ]
     );
 }
 
@@ -373,4 +380,192 @@ fn repo_mode_falls_back_to_the_org_template() {
     );
 
     assert_eq!(findings, []);
+}
+
+#[test]
+fn unexpected_heading_is_reported_at_its_line() {
+    let body = FILLED.replace("## Verification", "## Notes\n\nText.\n\n## Verification");
+
+    assert_eq!(
+        org(&body, &[]),
+        [(
+            "body/sections/unexpected".to_string(),
+            "heading `Notes` is not in the template".to_string(),
+            Some(9),
+        )]
+    );
+}
+
+#[test]
+fn unexpected_section_content_stays_out_of_the_previous_section() {
+    let body = "# Why\n\nText.\n\n## Notes\n\nA long note that must not count towards the `Why` section at all.\n\n## What\n\nText.\n\n## Verification\n\nText.\n\n## References\n\nRelated: https://x.test/1\n";
+
+    assert_eq!(
+        org(body, &[("Why", 30)]),
+        [
+            (
+                "body/sections/min-length".to_string(),
+                "section `Why` holds 5 characters, the minimum is 30".to_string(),
+                Some(1),
+            ),
+            (
+                "body/sections/unexpected".to_string(),
+                "heading `Notes` is not in the template".to_string(),
+                Some(5),
+            ),
+        ]
+    );
+}
+
+#[test]
+fn body_matching_the_template_headings_passes() {
+    assert_eq!(org(FILLED, &[]), []);
+    assert_eq!(org(FILLED, &[("Why", 54), ("References", 46)]), []);
+}
+
+#[test]
+fn unexpected_headings_are_reported_in_document_order() {
+    let body = FILLED
+        .replace("## Verification", "## Notes\n\nText.\n\n## Verification")
+        .replace("## References", "## Changelog\n\nText.\n\n## References");
+
+    assert_eq!(
+        org(&body, &[]),
+        [
+            (
+                "body/sections/unexpected".to_string(),
+                "heading `Notes` is not in the template".to_string(),
+                Some(9),
+            ),
+            (
+                "body/sections/unexpected".to_string(),
+                "heading `Changelog` is not in the template".to_string(),
+                Some(17),
+            ),
+        ]
+    );
+}
+
+#[test]
+fn unexpected_heading_between_required_sections_keeps_their_order() {
+    let body = "# Why\n\nText.\n\n## Notes\n\nText.\n\n## What\n\nText.\n\n## Verification\n\nText.\n\n## References\n\nRelated: https://x.test/1\n";
+
+    assert_eq!(
+        org(body, &[]),
+        [(
+            "body/sections/unexpected".to_string(),
+            "heading `Notes` is not in the template".to_string(),
+            Some(5),
+        )]
+    );
+    assert_eq!(
+        org(
+            "# Why\n\nText.\n\n## Notes\n\nText.\n\n## Verification\n\nText.\n\n## What\n\nText.\n\n## References\n\nRelated: https://x.test/1\n",
+            &[],
+        ),
+        [
+            (
+                "body/sections/order".to_string(),
+                "section `Verification` at line 9 is out of order: the template places it after `What`"
+                    .to_string(),
+                Some(9),
+            ),
+            (
+                "body/sections/unexpected".to_string(),
+                "heading `Notes` is not in the template".to_string(),
+                Some(5),
+            ),
+        ]
+    );
+    assert_eq!(
+        org(
+            "# Why\n\nText.\n\n## Notes\n\nText.\n\n## References\n\nRelated: https://x.test/1\n",
+            &[],
+        )
+        .iter()
+        .map(|(rule, _, line)| (rule.as_str(), *line))
+        .collect::<Vec<_>>(),
+        [
+            ("body/sections/missing", Some(5)),
+            ("body/sections/missing", Some(5)),
+            ("body/sections/unexpected", Some(5)),
+        ]
+    );
+}
+
+#[test]
+fn deep_sub_heading_under_a_section_is_not_unexpected() {
+    let body = FILLED.replace(
+        "- Add the body template rules",
+        "- Add the body template rules\n\n#### Detail\n\nMore text.",
+    );
+
+    assert_eq!(org(&body, &[]), []);
+}
+
+#[test]
+fn sub_heading_repeating_a_template_heading_is_not_the_section() {
+    let body = "# Why\n\n### What\n\nText.\n\n## What\n\nText.\n\n## Verification\n\nText.\n\n## References\n\nRelated: https://x.test/1\n";
+
+    assert_eq!(org(body, &[]), []);
+    assert_eq!(
+        org(
+            "# Why\n\n### What\n\nText.\n\n## Verification\n\nText.\n\n## References\n\nRelated: https://x.test/1\n",
+            &[],
+        ),
+        [(
+            "body/sections/missing".to_string(),
+            "section `What` is missing: the template requires `## What`".to_string(),
+            Some(7),
+        )]
+    );
+}
+
+#[test]
+fn heading_at_or_shallower_than_the_deepest_template_heading_is_a_section() {
+    let lint_against = |body: &str, template: &str| {
+        lint(
+            &policy(TemplateMode::Org, &[]),
+            &pull_request(body, "", Some(template)),
+        )
+        .into_iter()
+        .map(|finding| {
+            let line = finding.location.map(|location| {
+                assert_eq!(location.file, BODY_FILE);
+                location.line
+            });
+            (finding.rule, finding.message, line)
+        })
+        .collect::<Vec<_>>()
+    };
+
+    assert_eq!(
+        lint_against(
+            "# Summary\n\nText.\n\n## Before\n\nText.\n\n## After\n\nText.\n",
+            "## Before\n\n<!-- a -->\n\n## After\n\n<!-- b -->\n",
+        ),
+        [(
+            "body/sections/unexpected".to_string(),
+            "heading `Summary` is not in the template".to_string(),
+            Some(1),
+        )]
+    );
+    assert_eq!(
+        lint_against(
+            "## Added\n\nText.\n\n### Changed\n\nText.\n\n#### Note\n\nText.\n",
+            "### Added\n\n<!-- a -->\n\n### Changed\n\n<!-- b -->\n",
+        ),
+        [
+            (
+                "body/sections/missing".to_string(),
+                "section `Added` is missing: the template requires `### Added`".to_string(),
+                Some(1),
+            ),
+            (
+                "body/sections/unexpected".to_string(),
+                "heading `Added` is not in the template".to_string(),
+                Some(1),
+            ),
+        ]
+    );
 }
