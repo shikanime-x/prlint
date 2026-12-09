@@ -1,0 +1,37 @@
+[
+  {
+    "name": "a2a-mesh.md",
+    "type": "file",
+    "path": "docs/a2a-mesh.md",
+    "sha": "a92ff6cbb309ca6b4b635eb167c21aa38c21ed39",
+    "size": 2265
+  },
+  {
+    "name": "automata-rootless-docker.md",
+    "type": "file",
+    "path": "docs/automata-rootless-docker.md",
+    "sha": "bf30f21b03fe5055e03032c5cdfd92577f486cca",
+    "size": 1749
+  },
+  {
+    "name": "automata-vault.md",
+    "type": "file",
+    "path": "docs/automata-vault.md",
+    "sha": "cee550ba45858716e0a385fafb6022d66fc0fceb",
+    "size": 4917
+  },
+  {
+    "name": "hermes-agent-build-pins.md",
+    "type": "file",
+    "path": "docs/hermes-agent-build-pins.md",
+    "sha": "a22a2124c14a262b43f87c5b9e302cb07d9904bf",
+    "size": 3081
+  },
+  {
+    "name": "nix-build-dirs.md",
+    "type": "file",
+    "path": "docs/nix-build-dirs.md",
+    "sha": "6b2ae34a2142049dded098afe6a2d0f67f225c37",
+    "size": 1734
+  }
+]

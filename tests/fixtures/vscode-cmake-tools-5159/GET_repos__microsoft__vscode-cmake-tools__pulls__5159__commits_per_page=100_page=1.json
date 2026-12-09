@@ -1,0 +1,16 @@
+[
+  {
+    "commit": {
+      "message": "Update changelog version to 1.25.10\n\nCo-authored-by: Copilot \u003c223556219+Copilot@users.noreply.github.com\u003e\n\nCopilot-Session: e1f8f040-4dd3-4dba-8369-22d3d5a8b1b1"
+    },
+    "html_url": "https://github.com/microsoft/vscode-cmake-tools/commit/a497c1b4d72e8ea3254d04fcee712adcaff89429",
+    "sha": "a497c1b4d72e8ea3254d04fcee712adcaff89429"
+  },
+  {
+    "commit": {
+      "message": "Merge branch 'main' into update-changelog-1.25.10"
+    },
+    "html_url": "https://github.com/microsoft/vscode-cmake-tools/commit/7944b87e343c1798df912e8d449f2a12f551db1a",
+    "sha": "7944b87e343c1798df912e8d449f2a12f551db1a"
+  }
+]

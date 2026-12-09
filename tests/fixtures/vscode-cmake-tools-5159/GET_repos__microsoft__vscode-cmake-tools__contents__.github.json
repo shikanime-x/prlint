@@ -1,0 +1,44 @@
+[
+  {
+    "name": "ISSUE_TEMPLATE",
+    "type": "dir",
+    "path": ".github/ISSUE_TEMPLATE",
+    "sha": "4e2c46db44f9ced456f42d7df4dbd9697c8daf22",
+    "size": 0
+  },
+  {
+    "name": "copilot-instructions.md",
+    "type": "file",
+    "path": ".github/copilot-instructions.md",
+    "sha": "e4348eaeaa0de75e1e3d688c19d3dcfc3a4a4211",
+    "size": 14141
+  },
+  {
+    "name": "dependabot.yml",
+    "type": "file",
+    "path": ".github/dependabot.yml",
+    "sha": "2c48305b7ebfacab31ce047af013052697fd778b",
+    "size": 212
+  },
+  {
+    "name": "scripts",
+    "type": "dir",
+    "path": ".github/scripts",
+    "sha": "1adc26fcf0cfe1a8788ea5f7d0cc1fb2680ff4a6",
+    "size": 0
+  },
+  {
+    "name": "skills",
+    "type": "dir",
+    "path": ".github/skills",
+    "sha": "4026b7c318adbba92cda3451406896a3e95528f9",
+    "size": 0
+  },
+  {
+    "name": "workflows",
+    "type": "dir",
+    "path": ".github/workflows",
+    "sha": "c4cabf1c576cb948ed170fd6efc8968f729f8810",
+    "size": 0
+  }
+]

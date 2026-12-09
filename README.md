@@ -24,6 +24,22 @@ ok: policy loaded
 the lint rules emit. The rules land with the next units; until then `lint`
 only validates the policy.
 
+`prlint fetch` prints a pull request and its resolved template as JSON. It
+reads `GITHUB_TOKEN`, honors `HTTPS_PROXY`, and takes a GitHub event file or
+a repository and a pull request number:
+
+```console
+./target/debug/prlint fetch --event-file "$GITHUB_EVENT_PATH"
+./target/debug/prlint fetch --repo shikanime-x/ghvfs --pr 24
+```
+
+The model carries the title, body, labels, draft flag, base and head refs,
+additions, deletions, changed files, commit subjects and closing issues.
+`template` is the repository template, searched in `.github/`, the root and
+`docs/`; when the repository has none it is the org default from
+`<org>/.github`, which `org_template` always reports. No template anywhere
+is an error, never an empty string.
+
 ## Policy
 
 `prlint.hujson` at the repository root is the policy. It is JSON with

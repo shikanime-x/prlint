@@ -1,0 +1,11 @@
+{
+  "data": { "repository": { "pullRequest": null } },
+  "errors": [
+    {
+      "type": "NOT_FOUND",
+      "message": "Could not resolve to a PullRequest with the number of 99999.",
+      "path": ["repository", "pullRequest"],
+      "locations": [{ "column": 5, "line": 3 }]
+    }
+  ]
+}

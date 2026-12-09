@@ -1,0 +1,121 @@
+[
+  {
+    "name": "CODEOWNERS",
+    "type": "file",
+    "path": ".github/CODEOWNERS",
+    "sha": "71fd1d4544f794c32c882f010fce8fa6793f324a",
+    "size": 4728
+  },
+  {
+    "name": "ISSUE_TEMPLATE",
+    "type": "dir",
+    "path": ".github/ISSUE_TEMPLATE",
+    "sha": "2895fe1ad2d887328c7c7ae96f9cb6ba4c3fc6cf",
+    "size": 0
+  },
+  {
+    "name": "PULL_REQUEST_TEMPLATE",
+    "type": "dir",
+    "path": ".github/PULL_REQUEST_TEMPLATE",
+    "sha": "0c1f8a4b651f6ce7b8d20c558400ee0d158b6d1c",
+    "size": 0
+  },
+  {
+    "name": "agents",
+    "type": "dir",
+    "path": ".github/agents",
+    "sha": "ee6153e0ebe2046bc7314273e036ce2776dbc8c8",
+    "size": 0
+  },
+  {
+    "name": "aw",
+    "type": "dir",
+    "path": ".github/aw",
+    "sha": "807f6e1a9e2a61b288321da7d5cc5ced19567eb2",
+    "size": 0
+  },
+  {
+    "name": "code-review-instructions.md",
+    "type": "file",
+    "path": ".github/code-review-instructions.md",
+    "sha": "b51d4025c9f45c1183a1ebd8b2ddf83fcd86fff9",
+    "size": 227
+  },
+  {
+    "name": "copilot-instructions.md",
+    "type": "file",
+    "path": ".github/copilot-instructions.md",
+    "sha": "07523b72fee3776b3a84765a3ed68adc09f0a359",
+    "size": 14665
+  },
+  {
+    "name": "copilot",
+    "type": "dir",
+    "path": ".github/copilot",
+    "sha": "32d5a42493016f6470b17c1d2d7349ae42248afe",
+    "size": 0
+  },
+  {
+    "name": "dependabot.yml",
+    "type": "file",
+    "path": ".github/dependabot.yml",
+    "sha": "2a16e48a5a61385b34f85011fa02b2a26c99c2fa",
+    "size": 517
+  },
+  {
+    "name": "instructions",
+    "type": "dir",
+    "path": ".github/instructions",
+    "sha": "27141fa2574d0af6f51a6931e1fda0a4d831a5cc",
+    "size": 0
+  },
+  {
+    "name": "labeler-readme.md",
+    "type": "file",
+    "path": ".github/labeler-readme.md",
+    "sha": "aac3518cecb26d2ee24d7bfc475b1a1e7b42c7dc",
+    "size": 2050
+  },
+  {
+    "name": "mcp.json",
+    "type": "file",
+    "path": ".github/mcp.json",
+    "sha": "b953af2639e340c53ffcc7de54ebc9095d832ff6",
+    "size": 147
+  },
+  {
+    "name": "move.yml",
+    "type": "file",
+    "path": ".github/move.yml",
+    "sha": "013f705a0883c07bd81e5077d9553eb6aff1d600",
+    "size": 612
+  },
+  {
+    "name": "policies",
+    "type": "dir",
+    "path": ".github/policies",
+    "sha": "af5c75e5f634013e12b8419b91c88042254330e5",
+    "size": 0
+  },
+  {
+    "name": "prompts",
+    "type": "dir",
+    "path": ".github/prompts",
+    "sha": "9f53a0a421ddc5aef95041b2ae29ebf83145980c",
+    "size": 0
+  },
+  {
+    "name": "skills",
+    "type": "dir",
+    "path": ".github/skills",
+    "sha": "5fe02818ccdee7427d0fd1109603ddcccc7e3ef1",
+    "size": 0
+  },
+  {
+    "name": "workflows",
+    "type": "dir",
+    "path": ".github/workflows",
+    "sha": "142a9bc00c3a7ef6fe25590c562b6fc431bb1f90",
+    "size": 0
+  }
+]

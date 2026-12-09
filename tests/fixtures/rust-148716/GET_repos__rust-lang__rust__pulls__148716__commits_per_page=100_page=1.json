@@ -1,0 +1,28 @@
+[
+  {
+    "commit": {
+      "message": "Fix `#[type_const]` attribute placement validation"
+    },
+    "html_url": "https://github.com/rust-lang/rust/commit/e56de95478fc5173078625511ff8ff9bde28b810",
+    "sha": "e56de95478fc5173078625511ff8ff9bde28b810"
+  },
+  {
+    "commit": { "message": "Perform WF-checking on type_const RHS's" },
+    "html_url": "https://github.com/rust-lang/rust/commit/c0939d4ec01bb1d5e3858b1a7c3d6bd5b2668e12",
+    "sha": "c0939d4ec01bb1d5e3858b1a7c3d6bd5b2668e12"
+  },
+  {
+    "commit": {
+      "message": "Check type_const type is ConstParamTy_ and that RHS matches it"
+    },
+    "html_url": "https://github.com/rust-lang/rust/commit/9ba89327df659b47dadddfcb662fa82ff04ec616",
+    "sha": "9ba89327df659b47dadddfcb662fa82ff04ec616"
+  },
+  {
+    "commit": {
+      "message": "Check that impls of `#[type_const]` consts also have the attr"
+    },
+    "html_url": "https://github.com/rust-lang/rust/commit/db2fbdb714fbb88ba9897947e6f8c66093a0214e",
+    "sha": "db2fbdb714fbb88ba9897947e6f8c66093a0214e"
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "name": ".comin-trigger",
+    "type": "file",
+    "path": ".comin-trigger",
+    "sha": "86aef7a31a7cc2fac436cd3fdb93b3eba23a1d46",
+    "size": 31
+  },
+  {
+    "name": ".comin-trigger2",
+    "type": "file",
+    "path": ".comin-trigger2",
+    "sha": "0f55755059a769b75e67982b41c29b3797129170",
+    "size": 29
+  },
+  {
+    "name": ".envrc",
+    "type": "file",
+    "path": ".envrc",
+    "sha": "967f0d6c75c612224c9fc02ec3ba78562a2f49a7",
+    "size": 334
+  },
+  {
+    "name": ".github",
+    "type": "dir",
+    "path": ".github",
+    "sha": "6af8c2a0bdbdbdb8f8329ea361f05e77c4ffb106",
+    "size": 0
+  },
+  {
+    "name": ".gitignore",
+    "type": "file",
+    "path": ".gitignore",
+    "sha": "304ff83314ce4ee66893f851546fa864d0ab2132",
+    "size": 6820
+  },
+  {
+    "name": "AGENTS.md",
+    "type": "file",
+    "path": "AGENTS.md",
+    "sha": "01d6455ad47a5458798f6aac0c0ae1af157174f5",
+    "size": 2445
+  },
+  {
+    "name": "LICENSE",
+    "type": "file",
+    "path": "LICENSE",
+    "sha": "29ebfa545f5580919a4e884d7014d7a3eb2df762",
+    "size": 34522
+  },
+  {
+    "name": "README.md",
+    "type": "file",
+    "path": "README.md",
+    "sha": "470efda76541f10e46cc04eb43fb25147ff58733",
+    "size": 6772
+  },
+  {
+    "name": "docs",
+    "type": "dir",
+    "path": "docs",
+    "sha": "157ee158fdad8fe1ae177c3cba3d8373fc27c282",
+    "size": 0
+  },
+  {
+    "name": "flake.lock",
+    "type": "file",
+    "path": "flake.lock",
+    "sha": "8c719d8954f935344ab234a5b92bf723e5ceb29c",
+    "size": 34652
+  },
+  {
+    "name": "flake.nix",
+    "type": "file",
+    "path": "flake.nix",
+    "sha": "3b145af19fa19f70ee73c4790a062c71628dd0be",
+    "size": 5922
+  },
+  {
+    "name": "infra",
+    "type": "dir",
+    "path": "infra",
+    "sha": "f15ee58fa4f99fd4da2d8acae09bd66e611ef51d",
+    "size": 0
+  },
+  {
+    "name": "modules",
+    "type": "dir",
+    "path": "modules",
+    "sha": "e4a6b2632e6874a6f4c86968decaf691f44367e1",
+    "size": 0
+  },
+  {
+    "name": "pkgs",
+    "type": "dir",
+    "path": "pkgs",
+    "sha": "31693c187156db4d0686bf73e0d4fe05b5c9a508",
+    "size": 0
+  },
+  {
+    "name": "secrets",
+    "type": "dir",
+    "path": "secrets",
+    "sha": "4a60f03ecb043f6cb0ee955e6a44ac142839a8b1",
+    "size": 0
+  },
+  {
+    "name": "skaffold.yaml",
+    "type": "file",
+    "path": "skaffold.yaml",
+    "sha": "daf436a660f1f17c10bdaba5686568d84083eec3",
+    "size": 800
+  }
+]

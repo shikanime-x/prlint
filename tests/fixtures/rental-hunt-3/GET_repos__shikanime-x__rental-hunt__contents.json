@@ -1,0 +1,58 @@
+[
+  {
+    "name": ".agents",
+    "type": "dir",
+    "path": ".agents",
+    "sha": "152150805f65942774ba64caff98a256051ca009",
+    "size": 0
+  },
+  {
+    "name": ".gitignore",
+    "type": "file",
+    "path": ".gitignore",
+    "sha": "0206b04e9143d7387428f5339e55cc127060df54",
+    "size": 34
+  },
+  {
+    "name": "AGENTS.md",
+    "type": "file",
+    "path": "AGENTS.md",
+    "sha": "424ec3f7bc05eb18df65888ed2c7774640a9f1ac",
+    "size": 4781
+  },
+  {
+    "name": "LICENSE",
+    "type": "file",
+    "path": "LICENSE",
+    "sha": "912a24a0958cf138c5f94a6f41c971b4faf7d65a",
+    "size": 11347
+  },
+  {
+    "name": "README.md",
+    "type": "file",
+    "path": "README.md",
+    "sha": "7b5ec62496021c909bedf0f5a4d1aa83d998179c",
+    "size": 1498
+  },
+  {
+    "name": "candidates",
+    "type": "dir",
+    "path": "candidates",
+    "sha": "540515077f3b2bace81d4a600d8ff3f7ab63c7c6",
+    "size": 0
+  },
+  {
+    "name": "research",
+    "type": "dir",
+    "path": "research",
+    "sha": "03180390c3b318aaff0d0a78a56eff0f4a1a5ad6",
+    "size": 0
+  },
+  {
+    "name": "visits",
+    "type": "dir",
+    "path": "visits",
+    "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+    "size": 0
+  }
+]

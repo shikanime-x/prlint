@@ -1,0 +1,275 @@
+[
+  {
+    "name": ".devcontainer",
+    "type": "dir",
+    "path": ".devcontainer",
+    "sha": "8234ba5f33fe13257976ef440c9d6bb924df4d8f",
+    "size": 0
+  },
+  {
+    "name": ".editorconfig",
+    "type": "file",
+    "path": ".editorconfig",
+    "sha": "686f503c1f9a432a155a73d9cb9d9ca83cf7aaf1",
+    "size": 172
+  },
+  {
+    "name": ".eslintignore",
+    "type": "file",
+    "path": ".eslintignore",
+    "sha": "8a5254e690e2361216bceab70bf6344cd46a82c6",
+    "size": 85
+  },
+  {
+    "name": ".eslintrc.js",
+    "type": "file",
+    "path": ".eslintrc.js",
+    "sha": "795d0b79e452a1a275cb73d2a71f3f5d8250d9c0",
+    "size": 5562
+  },
+  {
+    "name": ".gitattributes",
+    "type": "file",
+    "path": ".gitattributes",
+    "sha": "324d2d74bd04279aa8884e4476dcc9fe949da35c",
+    "size": 36
+  },
+  {
+    "name": ".github",
+    "type": "dir",
+    "path": ".github",
+    "sha": "e13d8db5d7f0cfacc24280ac5deb85b312dae9e3",
+    "size": 0
+  },
+  {
+    "name": ".gitignore",
+    "type": "file",
+    "path": ".gitignore",
+    "sha": "a7541d124b09f17529a48666ac6cc57b54a1d627",
+    "size": 346
+  },
+  {
+    "name": ".mcp.json",
+    "type": "file",
+    "path": ".mcp.json",
+    "sha": "209568c4901df0e027f6ce4789c0600f2d6ed56a",
+    "size": 120
+  },
+  {
+    "name": ".npmrc",
+    "type": "file",
+    "path": ".npmrc",
+    "sha": "302e6e76a90464878807534ca0dbc65fb1e54e11",
+    "size": 261
+  },
+  {
+    "name": ".vscode",
+    "type": "dir",
+    "path": ".vscode",
+    "sha": "992470cd1ec6b4f1b987b3b0fb882b245cc26ed8",
+    "size": 0
+  },
+  {
+    "name": ".vscodeignore",
+    "type": "file",
+    "path": ".vscodeignore",
+    "sha": "4060cc911d7aafd2198bdcaa47d2ff62237265af",
+    "size": 362
+  },
+  {
+    "name": "CHANGELOG.md",
+    "type": "file",
+    "path": "CHANGELOG.md",
+    "sha": "dba9fc384f4945ac6e8eb7eb4559d6bc20960eee",
+    "size": 147568
+  },
+  {
+    "name": "CONTRIBUTING.md",
+    "type": "file",
+    "path": "CONTRIBUTING.md",
+    "sha": "10bf5f1540ed00015c9df516917ca20b6c9d8124",
+    "size": 2089
+  },
+  {
+    "name": "CodeQL.yml",
+    "type": "file",
+    "path": "CodeQL.yml",
+    "sha": "846c18c438b3166b272ff2fbb14aeea001ba952c",
+    "size": 92
+  },
+  {
+    "name": "EXTENSIBILITY.md",
+    "type": "file",
+    "path": "EXTENSIBILITY.md",
+    "sha": "098f1e2e6e698846c4975549d36a64bae7820d93",
+    "size": 551
+  },
+  {
+    "name": "LICENSE.txt",
+    "type": "file",
+    "path": "LICENSE.txt",
+    "sha": "5887d872b3bcf79f213b20d9abdcd20a2d8b39d2",
+    "size": 1096
+  },
+  {
+    "name": "README.md",
+    "type": "file",
+    "path": "README.md",
+    "sha": "44e270ef374456b346e6eda6e9f730a197e8976d",
+    "size": 6046
+  },
+  {
+    "name": "SECURITY.md",
+    "type": "file",
+    "path": "SECURITY.md",
+    "sha": "869fdfe2b246991a053fab9cfec1bed3ab532ab1",
+    "size": 2757
+  },
+  {
+    "name": "THIRD.md",
+    "type": "file",
+    "path": "THIRD.md",
+    "sha": "8e0ff3db4b70c4fcf58b59e777dc5cda482fd1e8",
+    "size": 1138
+  },
+  {
+    "name": "ThirdPartyNotices.txt",
+    "type": "file",
+    "path": "ThirdPartyNotices.txt",
+    "sha": "a750b03f2a0ba8ccb6ce74bb5c372b372530a696",
+    "size": 190518
+  },
+  {
+    "name": "assets",
+    "type": "dir",
+    "path": "assets",
+    "sha": "846cab615632a0f08e6c99088a53bd848edb6479",
+    "size": 0
+  },
+  {
+    "name": "cgmanifest.json",
+    "type": "file",
+    "path": "cgmanifest.json",
+    "sha": "f18787d1a8cc55c1fd8e6d1a5e0688c6ab995b14",
+    "size": 699
+  },
+  {
+    "name": "docs",
+    "type": "dir",
+    "path": "docs",
+    "sha": "7e7ef4a6c9067b2eec7081ec32ff1c4f57c3f678",
+    "size": 0
+  },
+  {
+    "name": "gulpfile.js",
+    "type": "file",
+    "path": "gulpfile.js",
+    "sha": "8ad4528a5e455fcf12393bbcf1f1f9af9d87b395",
+    "size": 14112
+  },
+  {
+    "name": "i18n",
+    "type": "dir",
+    "path": "i18n",
+    "sha": "2d4d383f09595ccdd60e5b744ab6ae117f836cf9",
+    "size": 0
+  },
+  {
+    "name": "jobs",
+    "type": "dir",
+    "path": "jobs",
+    "sha": "6bb72859193b2a4d78c502efc42deaaeb3e7f291",
+    "size": 0
+  },
+  {
+    "name": "package.json",
+    "type": "file",
+    "path": "package.json",
+    "sha": "51c4f1a52297d7a4d81a8e3a84ffdf64255c1fce",
+    "size": 176137
+  },
+  {
+    "name": "package.nls.json",
+    "type": "file",
+    "path": "package.nls.json",
+    "sha": "83dfe3fdb8da1b50daa0e806e7a56b49b8b77ee4",
+    "size": 58049
+  },
+  {
+    "name": "res",
+    "type": "dir",
+    "path": "res",
+    "sha": "a5a4f9c52b0923e14894cf81f64116f33b333a60",
+    "size": 0
+  },
+  {
+    "name": "schemas",
+    "type": "dir",
+    "path": "schemas",
+    "sha": "ae22d474b347c14f4ba7471c53328e06c9afc8bd",
+    "size": 0
+  },
+  {
+    "name": "src",
+    "type": "dir",
+    "path": "src",
+    "sha": "41622ed232a617ebda325bfbb270319782aeb8d6",
+    "size": 0
+  },
+  {
+    "name": "syntaxes",
+    "type": "dir",
+    "path": "syntaxes",
+    "sha": "9a55e4d2bd76a06cdd5084fb2735001bc0e8c281",
+    "size": 0
+  },
+  {
+    "name": "test.tsconfig.json",
+    "type": "file",
+    "path": "test.tsconfig.json",
+    "sha": "9d6d7517089aee11c38e46110c6176cc5307020a",
+    "size": 713
+  },
+  {
+    "name": "test",
+    "type": "dir",
+    "path": "test",
+    "sha": "26eb5864c2e94695df91ea6c032503ef80a72da0",
+    "size": 0
+  },
+  {
+    "name": "tools",
+    "type": "dir",
+    "path": "tools",
+    "sha": "2f92fad2e65eef24d644f1665531943430204bf6",
+    "size": 0
+  },
+  {
+    "name": "translations_auto_pr.js",
+    "type": "file",
+    "path": "translations_auto_pr.js",
+    "sha": "7fc4fd76080a8337d668d42d0a0befe50fe6deff",
+    "size": 14471
+  },
+  {
+    "name": "tsconfig.json",
+    "type": "file",
+    "path": "tsconfig.json",
+    "sha": "4cc4364ac029f5ed599ff005b3dbc7211d46f6f7",
+    "size": 636
+  },
+  {
+    "name": "webpack.config.js",
+    "type": "file",
+    "path": "webpack.config.js",
+    "sha": "8134d60486a5e21eb1571304b521464370c4f478",
+    "size": 2586
+  },
+  {
+    "name": "yarn.lock",
+    "type": "file",
+    "path": "yarn.lock",
+    "sha": "531218faabc6ee19fabfa6a5cb4ba35ca666deca",
+    "size": 384167
+  }
+]

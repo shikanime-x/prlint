@@ -1,0 +1,9 @@
+[
+  {
+    "commit": {
+      "message": "Remove obsolete RuntimeFlavor plumbing\n\nCoreCLR is now the only product runtime selected by these build and test paths. Remove the obsolete RuntimeFlavor and LibrariesRuntimeFlavor property propagation, simplify the resulting platform gates, and delete the unused Hosting integration-test flavor enum and branches.\n\nKeep the unrelated data-contract and EventPipe/eventing RuntimeFlavor concepts intact.\n\nCo-authored-by: Copilot App \u003c223556219+Copilot@users.noreply.github.com\u003e"
+    },
+    "html_url": "https://github.com/dotnet/runtime/commit/f61aba30de9ca58308bde980cf904d0474480858",
+    "sha": "f61aba30de9ca58308bde980cf904d0474480858"
+  }
+]

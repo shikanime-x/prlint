@@ -1,0 +1,114 @@
+[
+  {
+    "name": "README.md",
+    "type": "file",
+    "path": "docs/README.md",
+    "sha": "3a3bdc93931f0e9e764518b4954fa9472d55e34d",
+    "size": 5755
+  },
+  {
+    "name": "build.md",
+    "type": "file",
+    "path": "docs/build.md",
+    "sha": "92b9b1e074e62b2e4fc0ccb259278e12c88a7b00",
+    "size": 6024
+  },
+  {
+    "name": "cmake-options-configuration.md",
+    "type": "file",
+    "path": "docs/cmake-options-configuration.md",
+    "sha": "3d8b195d5780602dad9ac35d7cce9d8dcad59345",
+    "size": 11641
+  },
+  {
+    "name": "cmake-presets.md",
+    "type": "file",
+    "path": "docs/cmake-presets.md",
+    "sha": "95bc09757dfedd70417b6d6a41db3e2d7620ee7d",
+    "size": 25889
+  },
+  {
+    "name": "cmake-settings.md",
+    "type": "file",
+    "path": "docs/cmake-settings.md",
+    "sha": "da82d037f5f53772e9b5803cf8d64912f07415cd",
+    "size": 31541
+  },
+  {
+    "name": "configure.md",
+    "type": "file",
+    "path": "docs/configure.md",
+    "sha": "dc4349b5e8c25055c041b5233fcb5402e24e58b8",
+    "size": 5623
+  },
+  {
+    "name": "debug-launch.md",
+    "type": "file",
+    "path": "docs/debug-launch.md",
+    "sha": "06a0fffa335c957f9ae9ab5ed4a354b6114ad5d6",
+    "size": 14755
+  },
+  {
+    "name": "debug.md",
+    "type": "file",
+    "path": "docs/debug.md",
+    "sha": "1d113c6f065594f301f228b4d5eb04e547fcb8cf",
+    "size": 2821
+  },
+  {
+    "name": "faq.md",
+    "type": "file",
+    "path": "docs/faq.md",
+    "sha": "c16f1d27a181cccfd046bc9176fc0adcca3151ea",
+    "size": 2172
+  },
+  {
+    "name": "how-to.md",
+    "type": "file",
+    "path": "docs/how-to.md",
+    "sha": "6bd58ae1ce1bb2c184325d8f7ac49e2b9c75eef8",
+    "size": 2199
+  },
+  {
+    "name": "images",
+    "type": "dir",
+    "path": "docs/images",
+    "sha": "e9f79075ac05b578afcff9507f004950318f8f08",
+    "size": 0
+  },
+  {
+    "name": "kits.md",
+    "type": "file",
+    "path": "docs/kits.md",
+    "sha": "9a50e6dfbbbd4743d5ba34bc24d99316b80bb0ab",
+    "size": 15074
+  },
+  {
+    "name": "pull_request_template.md",
+    "type": "file",
+    "path": "docs/pull_request_template.md",
+    "sha": "296b5ff7852e155131d591bede6973a44e206fb5",
+    "size": 713
+  },
+  {
+    "name": "tasks.md",
+    "type": "file",
+    "path": "docs/tasks.md",
+    "sha": "c6559d787c7de263b48cdf6291ae62506dee056c",
+    "size": 5977
+  },
+  {
+    "name": "troubleshoot.md",
+    "type": "file",
+    "path": "docs/troubleshoot.md",
+    "sha": "66bd4c6558f9f7332aaed4f66747ae4fe3ba41ef",
+    "size": 2630
+  },
+  {
+    "name": "variants.md",
+    "type": "file",
+    "path": "docs/variants.md",
+    "sha": "b178b93fc6bf2050a2506dae93139e416162bb5f",
+    "size": 8542
+  }
+]

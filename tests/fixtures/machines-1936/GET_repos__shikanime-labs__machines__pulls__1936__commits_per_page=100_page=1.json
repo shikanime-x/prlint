@@ -1,0 +1,9 @@
+[
+  {
+    "commit": {
+      "message": "Set nix min-free/max-free on automata\n\nBuilds on automata fill the 32G root in bursts: kanban workers\nregistered 3.5 GiB of fresh store paths in 40 min on 2026-12-08, and\nfailed builds only self-clean once they hit ENOSPC. The weekly GC keeps\n30 days of age, so it never reaches those outputs. Set min-free to\n6 GiB and max-free to 9 GiB so the daemon collects dead paths,\nregardless of age, as soon as less than 6 GiB is free.\n\nCo-authored-by: Automata \u003cautomata@shikanime.studio\u003e"
+    },
+    "html_url": "https://github.com/shikanime-labs/machines/commit/76da035f76300e03afaf024f54443dc2dc7c12fe",
+    "sha": "76da035f76300e03afaf024f54443dc2dc7c12fe"
+  }
+]

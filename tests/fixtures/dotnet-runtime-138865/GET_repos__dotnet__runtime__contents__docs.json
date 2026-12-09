@@ -1,0 +1,86 @@
+[
+  {
+    "name": "README.md",
+    "type": "file",
+    "path": "docs/README.md",
+    "sha": "3d7f5a529ff02254e74e1610d6321d7f888ca511",
+    "size": 3613
+  },
+  {
+    "name": "area-owners.md",
+    "type": "file",
+    "path": "docs/area-owners.md",
+    "sha": "b4f25b57221e11241339cab0597bafdea67aa8dc",
+    "size": 64709
+  },
+  {
+    "name": "coding-guidelines",
+    "type": "dir",
+    "path": "docs/coding-guidelines",
+    "sha": "cdab1487ee055fec42bfa12f1f792b48ce7f6bba",
+    "size": 0
+  },
+  {
+    "name": "deep-dive-blog-posts.md",
+    "type": "file",
+    "path": "docs/deep-dive-blog-posts.md",
+    "sha": "4f5e0434b679b5afbdd2790da154c5fcc4a9ebde",
+    "size": 3383
+  },
+  {
+    "name": "design",
+    "type": "dir",
+    "path": "docs/design",
+    "sha": "9ec531a85983ed6c0e63a5df3efedf1e6cc11545",
+    "size": 0
+  },
+  {
+    "name": "infra",
+    "type": "dir",
+    "path": "docs/infra",
+    "sha": "485aba9025b890edc5c9775bdb53289b713f73c4",
+    "size": 0
+  },
+  {
+    "name": "issue-cleanup.md",
+    "type": "file",
+    "path": "docs/issue-cleanup.md",
+    "sha": "a4c2eaa6987d7fffe7553ebbd4c8a218783fb94a",
+    "size": 1272
+  },
+  {
+    "name": "issue-mappings",
+    "type": "dir",
+    "path": "docs/issue-mappings",
+    "sha": "27810399493f117b6bfa61d8466f7b15cfea3e45",
+    "size": 0
+  },
+  {
+    "name": "issues-pr-management.md",
+    "type": "file",
+    "path": "docs/issues-pr-management.md",
+    "sha": "10da88d1c9f2e1811ae4acc7ded412f3b98ddae7",
+    "size": 8618
+  },
+  {
+    "name": "project",
+    "type": "dir",
+    "path": "docs/project",
+    "sha": "1c6f941850c4e3613af11aa15f0fe5258a91b7ad",
+    "size": 0
+  },
+  {
+    "name": "tools",
+    "type": "dir",
+    "path": "docs/tools",
+    "sha": "f31489a001826ca5314cd2bd4a21f4fb5591f016",
+    "size": 0
+  },
+  {
+    "name": "workflow",
+    "type": "dir",
+    "path": "docs/workflow",
+    "sha": "1015be873ee7476a9c4516b557b66b1993c1eecd",
+    "size": 0
+  }
+]

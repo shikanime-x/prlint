@@ -1,0 +1,268 @@
+[
+  {
+    "name": ".CodeQL.yml",
+    "type": "file",
+    "path": ".CodeQL.yml",
+    "sha": "0f520f274e2d8617ada4a98a91de9ee4e2d920e7",
+    "size": 2856
+  },
+  {
+    "name": ".azuredevops",
+    "type": "dir",
+    "path": ".azuredevops",
+    "sha": "985e8163ccbff89aefa20817ae7f0c9d6f57e779",
+    "size": 0
+  },
+  {
+    "name": ".clang-format",
+    "type": "file",
+    "path": ".clang-format",
+    "sha": "e3845288a2aece185aa94e88e303e0134efde368",
+    "size": 20
+  },
+  {
+    "name": ".clang-tidy",
+    "type": "file",
+    "path": ".clang-tidy",
+    "sha": "798bd08d42f5d769cf2eb056dfd7decd457e36e6",
+    "size": 38
+  },
+  {
+    "name": ".claude",
+    "type": "dir",
+    "path": ".claude",
+    "sha": "32d5a42493016f6470b17c1d2d7349ae42248afe",
+    "size": 0
+  },
+  {
+    "name": ".config",
+    "type": "dir",
+    "path": ".config",
+    "sha": "c86d1dd09d264ce87b7ec5b2b34075ae0cb64041",
+    "size": 0
+  },
+  {
+    "name": ".devcontainer",
+    "type": "dir",
+    "path": ".devcontainer",
+    "sha": "ac1a9e075fdd49634033f3a12e90d834c0ced216",
+    "size": 0
+  },
+  {
+    "name": ".dockerignore",
+    "type": "file",
+    "path": ".dockerignore",
+    "sha": "9686b8f3c010c9186d1c048f845597f6f7887966",
+    "size": 4981
+  },
+  {
+    "name": ".editorconfig",
+    "type": "file",
+    "path": ".editorconfig",
+    "sha": "8eb34305d9a6dfd903bd7f8244a75f9832d1e5ee",
+    "size": 8807
+  },
+  {
+    "name": ".git-blame-ignore-revs",
+    "type": "file",
+    "path": ".git-blame-ignore-revs",
+    "sha": "1fc6be5183409fdec7d10d3cd1d581a1359fa2f3",
+    "size": 1983
+  },
+  {
+    "name": ".gitattributes",
+    "type": "file",
+    "path": ".gitattributes",
+    "sha": "7f4895aaeb67c4f343b45750dda704af78437eb3",
+    "size": 4902
+  },
+  {
+    "name": ".github",
+    "type": "dir",
+    "path": ".github",
+    "sha": "e7a40db8c2004f8c2233dc602e9674aea109c292",
+    "size": 0
+  },
+  {
+    "name": ".gitignore",
+    "type": "file",
+    "path": ".gitignore",
+    "sha": "fdfac4a1f0844ad75181588b6aed700d92533e89",
+    "size": 6039
+  },
+  {
+    "name": ".markdownlint.json",
+    "type": "file",
+    "path": ".markdownlint.json",
+    "sha": "e75148a6c568b9cd484c8c2461202e2b8e07ac4d",
+    "size": 60
+  },
+  {
+    "name": ".vsconfig",
+    "type": "file",
+    "path": ".vsconfig",
+    "sha": "060a95c228371cb2b826ef1bc19c2eaebd3cf45e",
+    "size": 2525
+  },
+  {
+    "name": "Build.proj",
+    "type": "file",
+    "path": "Build.proj",
+    "sha": "475477efc512114e4339b2d2027f447cfbd8e949",
+    "size": 2432
+  },
+  {
+    "name": "CODE-OF-CONDUCT.md",
+    "type": "file",
+    "path": "CODE-OF-CONDUCT.md",
+    "sha": "0fd65e978f79bfdc669be4e49d35e9ebf99c46ca",
+    "size": 258
+  },
+  {
+    "name": "CONTRIBUTING.md",
+    "type": "file",
+    "path": "CONTRIBUTING.md",
+    "sha": "ac214892c182df10821a5a0cb778014a8b8862f8",
+    "size": 15008
+  },
+  {
+    "name": "Directory.Build.props",
+    "type": "file",
+    "path": "Directory.Build.props",
+    "sha": "1d8e1f1f8aee30432b3e070ed489f939a0de22af",
+    "size": 30305
+  },
+  {
+    "name": "Directory.Build.rsp",
+    "type": "file",
+    "path": "Directory.Build.rsp",
+    "sha": "a37b62d6cb48697679cdf8bc07764d363c19099a",
+    "size": 174
+  },
+  {
+    "name": "Directory.Build.targets",
+    "type": "file",
+    "path": "Directory.Build.targets",
+    "sha": "de5379801b698b7868e231e47e6fcaa3a5b9c3aa",
+    "size": 14125
+  },
+  {
+    "name": "Directory.Solution.props",
+    "type": "file",
+    "path": "Directory.Solution.props",
+    "sha": "ebd67c8bde0388166f272b39450d00a5e93a220b",
+    "size": 234
+  },
+  {
+    "name": "LICENSE.TXT",
+    "type": "file",
+    "path": "LICENSE.TXT",
+    "sha": "984713a49622a96da110443c15477613bc12656b",
+    "size": 1116
+  },
+  {
+    "name": "NuGet.config",
+    "type": "file",
+    "path": "NuGet.config",
+    "sha": "5a6d428fabb501f4ea140d9fc371fcc326e23a60",
+    "size": 2314
+  },
+  {
+    "name": "PATENTS.TXT",
+    "type": "file",
+    "path": "PATENTS.TXT",
+    "sha": "695305bf6abbb980f3680b447da71343ca24d153",
+    "size": 2584
+  },
+  {
+    "name": "README.md",
+    "type": "file",
+    "path": "README.md",
+    "sha": "286ef22a1813b5e4aa368e3f504ee5cf09942b13",
+    "size": 4800
+  },
+  {
+    "name": "SECURITY.md",
+    "type": "file",
+    "path": "SECURITY.md",
+    "sha": "125b77a85822ce339556eb1698685c80656577d1",
+    "size": 1210
+  },
+  {
+    "name": "THIRD-PARTY-NOTICES.TXT",
+    "type": "file",
+    "path": "THIRD-PARTY-NOTICES.TXT",
+    "sha": "4278ece0b3d09c0ccb618577a2ef310a56a0b8d1",
+    "size": 97937
+  },
+  {
+    "name": "build.cmd",
+    "type": "file",
+    "path": "build.cmd",
+    "sha": "fd4aba34c4c92ce0366b1fda932b936a21fd0ee7",
+    "size": 205
+  },
+  {
+    "name": "build.sh",
+    "type": "file",
+    "path": "build.sh",
+    "sha": "9df7f38ad7163f4b38b90fd9ada69a06e57e67e3",
+    "size": 796
+  },
+  {
+    "name": "docs",
+    "type": "dir",
+    "path": "docs",
+    "sha": "5dedf2c01784266fa01c01dff8759df08c2cb030",
+    "size": 0
+  },
+  {
+    "name": "dotnet.cmd",
+    "type": "file",
+    "path": "dotnet.cmd",
+    "sha": "d0ab5814f339d5e9cbb41aa2302d3c08e1655245",
+    "size": 646
+  },
+  {
+    "name": "dotnet.sh",
+    "type": "file",
+    "path": "dotnet.sh",
+    "sha": "59df999a5927b1c8a0400b16f575fb86d37322d7",
+    "size": 733
+  },
+  {
+    "name": "eng",
+    "type": "dir",
+    "path": "eng",
+    "sha": "1d5d147357ff2d064e851ec5cd5d1cdeaaa6ce06",
+    "size": 0
+  },
+  {
+    "name": "es-metadata.yml",
+    "type": "file",
+    "path": "es-metadata.yml",
+    "sha": "3bdb1ce3e0b3a345cebc9e28543536812363ab74",
+    "size": 180
+  },
+  {
+    "name": "github-merge-flow.jsonc",
+    "type": "file",
+    "path": "github-merge-flow.jsonc",
+    "sha": "e48771024850f2300195bf34d441bf25610f7c9c",
+    "size": 1178
+  },
+  {
+    "name": "global.json",
+    "type": "file",
+    "path": "global.json",
+    "sha": "ed8c532fea3cdafcce26e82955bb31ff4aab4923",
+    "size": 739
+  },
+  {
+    "name": "src",
+    "type": "dir",
+    "path": "src",
+    "sha": "bda211d14ec189b8a122ca3958e9276e64752a7a",
+    "size": 0
+  }
+]

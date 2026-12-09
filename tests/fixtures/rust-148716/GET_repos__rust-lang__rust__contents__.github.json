@@ -1,0 +1,37 @@
+[
+  {
+    "name": "FUNDING.yml",
+    "type": "file",
+    "path": ".github/FUNDING.yml",
+    "sha": "dbe0dc229a1a36ab70c1a30055cf7eb23c48a1cc",
+    "size": 65
+  },
+  {
+    "name": "ISSUE_TEMPLATE",
+    "type": "dir",
+    "path": ".github/ISSUE_TEMPLATE",
+    "sha": "b17084ee2fd21bdceef222b600a1bce89d7c7a5c",
+    "size": 0
+  },
+  {
+    "name": "pull_request_template.md",
+    "type": "file",
+    "path": ".github/pull_request_template.md",
+    "sha": "8abe1d818de1cc1eea07968073f936436b32ea32",
+    "size": 1231
+  },
+  {
+    "name": "renovate.json5",
+    "type": "file",
+    "path": ".github/renovate.json5",
+    "sha": "6124c131069a2538ccb34ff0b45af9cc4a8bdf01",
+    "size": 4261
+  },
+  {
+    "name": "workflows",
+    "type": "dir",
+    "path": ".github/workflows",
+    "sha": "0f62ee220f76b6a7502f494ebc1f949d251c3f25",
+    "size": 0
+  }
+]
