@@ -64,6 +64,7 @@
       devlib,
       flake-parts,
       git-hooks,
+      nix2container,
       treefmt-nix,
       ...
     }:
@@ -74,17 +75,53 @@
         git-hooks.flakeModule
         treefmt-nix.flakeModule
       ];
-      perSystem = _: {
-        devenv.shells.default = {
-          devenv.root = builtins.getEnv "PWD";
-          imports = [
-            devlib.devenvModules.git
-            devlib.devenvModules.nix
-            devlib.devenvModules.rust
-            devlib.devenvModules.shell
-          ];
+      perSystem =
+        { pkgs, system, ... }:
+        let
+          prlint = pkgs.rustPlatform.buildRustPackage {
+            pname = "prlint";
+            version = (builtins.fromTOML (builtins.readFile ./Cargo.toml)).package.version;
+            src = ./.;
+            cargoLock.lockFile = ./Cargo.lock;
+            doCheck = false;
+          };
+        in
+        {
+          packages = {
+            inherit prlint;
+          }
+          // pkgs.lib.optionalAttrs pkgs.stdenv.hostPlatform.isLinux {
+            prlint-image = nix2container.packages.${system}.nix2container.buildImage {
+              name = "ghcr.io/shikanime-x/prlint";
+              copyToRoot = pkgs.buildEnv {
+                name = "prlint-root";
+                paths = [
+                  prlint
+                  pkgs.coreutils
+                ];
+                pathsToLink = [ "/bin" ];
+              };
+              config = {
+                Env = [ "PATH=/bin" ];
+                Entrypoint = [
+                  (pkgs.writeShellScript "prlint-entrypoint" (builtins.readFile ./nix/entrypoint.sh))
+                ];
+                Labels = {
+                  "org.opencontainers.image.source" = "https://github.com/shikanime-x/prlint";
+                };
+              };
+            };
+          };
+          devenv.shells.default = {
+            devenv.root = builtins.getEnv "PWD";
+            imports = [
+              devlib.devenvModules.git
+              devlib.devenvModules.nix
+              devlib.devenvModules.rust
+              devlib.devenvModules.shell
+            ];
+          };
         };
-      };
       systems = [
         "x86_64-linux"
         "aarch64-linux"

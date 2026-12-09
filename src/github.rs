@@ -23,7 +23,8 @@ const CLOSING_ISSUES_QUERY: &str = "query($owner: String!, $name: String!, $numb
   }
 }";
 
-#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
 pub struct PullRequest {
     pub repo: String,
     pub number: u64,
@@ -38,11 +39,14 @@ pub struct PullRequest {
     pub changed_files: u32,
     pub commit_subjects: Vec<String>,
     pub closing_issues: Vec<u64>,
+    #[serde(default)]
     pub template: String,
+    #[serde(default)]
     pub org_template: Option<String>,
 }
 
-#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
 pub struct Ref {
     pub name: String,
     pub sha: String,

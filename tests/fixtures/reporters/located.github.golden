@@ -1,0 +1,1 @@
+::error file=docs/notes%3A a%2C 100%25.md,line=3,title=metadata/title/pattern::title "a%3A b%2C c%25" does not match the pattern "^[A-Z]"
