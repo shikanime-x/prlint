@@ -1,0 +1,65 @@
+[
+  {
+    "name": "ISSUE_TEMPLATE",
+    "type": "dir",
+    "path": ".github/ISSUE_TEMPLATE",
+    "sha": "cf297fed61b83a4f053fd99919f4255fce7db1b8",
+    "size": 0
+  },
+  {
+    "name": "actions",
+    "type": "dir",
+    "path": ".github/actions",
+    "sha": "c5cc229da3563f2438f3d4111f95c3f7aafc4069",
+    "size": 0
+  },
+  {
+    "name": "agents",
+    "type": "dir",
+    "path": ".github/agents",
+    "sha": "be86e81d11161979b7d93e64b69bdbf40ae84cbc",
+    "size": 0
+  },
+  {
+    "name": "codecov.yml",
+    "type": "file",
+    "path": ".github/codecov.yml",
+    "sha": "fec29d63b48116c958ffc48eebc5d9076bc0aa7d",
+    "size": 198
+  },
+  {
+    "name": "codeql",
+    "type": "dir",
+    "path": ".github/codeql",
+    "sha": "f7b98eb30aab64eefc364435f7b4ed63b4112937",
+    "size": 0
+  },
+  {
+    "name": "dependabot.yml",
+    "type": "file",
+    "path": ".github/dependabot.yml",
+    "sha": "253d7ea60471a65c122db8b1ed5745ccaadbeac7",
+    "size": 516
+  },
+  {
+    "name": "pull_request_template.md",
+    "type": "file",
+    "path": ".github/pull_request_template.md",
+    "sha": "5ce1098e5837543b43afd0bb128983787fff6c9b",
+    "size": 666
+  },
+  {
+    "name": "skills",
+    "type": "dir",
+    "path": ".github/skills",
+    "sha": "9d386c8b4286e7bc0f16fc3f5a60831a9bdc60b3",
+    "size": 0
+  },
+  {
+    "name": "workflows",
+    "type": "dir",
+    "path": ".github/workflows",
+    "sha": "08083ad7b24c2698f0f0f3600c51246fa74fc152",
+    "size": 0
+  }
+]

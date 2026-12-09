@@ -1,0 +1,626 @@
+[
+  {
+    "commit": {
+      "message": "Assert CompilerHost.readDiretory for projectReferences with include\n\nFixes: #26785"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/3806ee74063849930504bf52f0eb809b0fc6b2d7",
+    "sha": "3806ee74063849930504bf52f0eb809b0fc6b2d7"
+  },
+  {
+    "commit": { "message": "hand over to LanguageServiceHost.readDirectory" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/d519e3f21ec36274726c44dab25c9eb48e34953f",
+    "sha": "d519e3f21ec36274726c44dab25c9eb48e34953f"
+  },
+  {
+    "commit": {
+      "message": "Enable allowSyntheticDefaultImports if esModuleInterop is enabled\n\nFixes #26193."
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/aaa723e2d2ee393331ac9d8eba29d66b80f415fe",
+    "sha": "aaa723e2d2ee393331ac9d8eba29d66b80f415fe"
+  },
+  {
+    "commit": {
+      "message": "Only perform async refactor if it won't delete code"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/5a72da76c28044e7b19e22bda98dcaa09d108762",
+    "sha": "5a72da76c28044e7b19e22bda98dcaa09d108762"
+  },
+  {
+    "commit": { "message": "Don't case on type node" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/f7f5b1ac87e88ba3a3b809de606b2eaf269e7136",
+    "sha": "f7f5b1ac87e88ba3a3b809de606b2eaf269e7136"
+  },
+  {
+    "commit": {
+      "message": "Error accessing abstract property in constructor of abstract subclass\n\nFixes: #26411"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/c203c27f00853e99bc68c80295d8d67ae077f279",
+    "sha": "c203c27f00853e99bc68c80295d8d67ae077f279"
+  },
+  {
+    "commit": {
+      "message": "Ensure diagnostic reporting matches code fix ability"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/95d57885c5efd05d3cb35fb8f7816a98bf56f1c6",
+    "sha": "95d57885c5efd05d3cb35fb8f7816a98bf56f1c6"
+  },
+  {
+    "commit": {
+      "message": "Remove unnecessary projectReferences from ExpandResult and referenceSpecs from ConfigFileSpecs"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/59060a1b9064c5ece4e2219ac6404ac45f5c1316",
+    "sha": "59060a1b9064c5ece4e2219ac6404ac45f5c1316"
+  },
+  {
+    "commit": {
+      "message": "Try the ParsedCommandLine from cache instead of re-reading contents of tsconfig file"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/50bcfb63280155dfd5f9ca51e366b7edf7c6b9ff",
+    "sha": "50bcfb63280155dfd5f9ca51e366b7edf7c6b9ff"
+  },
+  {
+    "commit": {
+      "message": "Refactoring to handle case sensitivity of the host when caching"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/521edc1c80cc2d1bcca4024e20625b69f7fb15d2",
+    "sha": "521edc1c80cc2d1bcca4024e20625b69f7fb15d2"
+  },
+  {
+    "commit": {
+      "message": "Add partial reload support also watch wild cards correctly.\nPartially fixes #26524"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/82041eb300260d06da720a47d6f660ae2ace1db2",
+    "sha": "82041eb300260d06da720a47d6f660ae2ace1db2"
+  },
+  {
+    "commit": {
+      "message": "Inline builder context instead of it being outside for easier access and resetting"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/228858f36c04bdfaab4303a4a826791a6e2b7cae",
+    "sha": "228858f36c04bdfaab4303a4a826791a6e2b7cae"
+  },
+  {
+    "commit": {
+      "message": "Update watches to wild card directories, input files, config files when project invalidates"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/6c57ebd00b6e84dba3059832b8a8e466aef783cf",
+    "sha": "6c57ebd00b6e84dba3059832b8a8e466aef783cf"
+  },
+  {
+    "commit": { "message": "Miscellaneous cleanup" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/8c9e8666ed6f02b5f7c29430e475cbe4a4ad4444",
+    "sha": "8c9e8666ed6f02b5f7c29430e475cbe4a4ad4444"
+  },
+  {
+    "commit": { "message": "[WIP] add test" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/7466ac1cd58b102547833f2a7c0b9037c2315d2b",
+    "sha": "7466ac1cd58b102547833f2a7c0b9037c2315d2b"
+  },
+  {
+    "commit": {
+      "message": "[WIP] Use original identifier name to count up from when renaming collisions"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/a4c87df821259ef03fd92b9993b93e10aee7fab8",
+    "sha": "a4c87df821259ef03fd92b9993b93e10aee7fab8"
+  },
+  {
+    "commit": { "message": "[WIP] Record original name of renamed variable" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/92edc2db56693186d7acf405c279c2e1898fecb5",
+    "sha": "92edc2db56693186d7acf405c279c2e1898fecb5"
+  },
+  {
+    "commit": { "message": "Update baselines" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/9079df1a4d3f6c67990674545079a1fa13eafc67",
+    "sha": "9079df1a4d3f6c67990674545079a1fa13eafc67"
+  },
+  {
+    "commit": {
+      "message": "Merge branch 'master' into tsbuildWatchImprovements"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/ec38ca4fcb296a2e68aa49e21e9ad9cd7b741f95",
+    "sha": "ec38ca4fcb296a2e68aa49e21e9ad9cd7b741f95"
+  },
+  {
+    "commit": {
+      "message": "Always resolve the config file to ResolvedConfigFile if its json, otherwise combine tsconfig.json"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/a172751bf9cf16a4652ed03f44858a73ff13bc32",
+    "sha": "a172751bf9cf16a4652ed03f44858a73ff13bc32"
+  },
+  {
+    "commit": {
+      "message": "Remove dead code and rearrange code to handle resolveProjectNames always returns array of resolved config file name"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/324073a1b28a15319b0704fa0720c9a0ce3ed8b4",
+    "sha": "324073a1b28a15319b0704fa0720c9a0ce3ed8b4"
+  },
+  {
+    "commit": { "message": "Start shaping SolutionBuilder API" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/ec6c9ea00404d370058025e5861cc563278968df",
+    "sha": "ec6c9ea00404d370058025e5861cc563278968df"
+  },
+  {
+    "commit": {
+      "message": "Cache global dependency graph and invalidate it only if doing full reload of the project or resetting builder context"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/5029a61983ec80bbfa15976414b78c3aca10d8b6",
+    "sha": "5029a61983ec80bbfa15976414b78c3aca10d8b6"
+  },
+  {
+    "commit": { "message": "Always create dependency graph and build order" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/c8cdb8146a8a63127db55fdc6ed0f686e64b7d0e",
+    "sha": "c8cdb8146a8a63127db55fdc6ed0f686e64b7d0e"
+  },
+  {
+    "commit": {
+      "message": "Maintain project references more clearly\n- no need to maintain map from referencing projects to references\n- When queueing for downstream projects, always handle build order"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/42479ca337459c24f27114676aed9beb9afbb343",
+    "sha": "42479ca337459c24f27114676aed9beb9afbb343"
+  },
+  {
+    "commit": { "message": "Deadcode removal" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/8a7550f82f887dd1e28d3f0b258a3a8f34c9dae2",
+    "sha": "8a7550f82f887dd1e28d3f0b258a3a8f34c9dae2"
+  },
+  {
+    "commit": {
+      "message": "Report file not found error about the project and watch config file even if not present"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/bdf1c782b2edf0cbc82b8f37bfa5f31dc5417133",
+    "sha": "bdf1c782b2edf0cbc82b8f37bfa5f31dc5417133"
+  },
+  {
+    "commit": {
+      "message": "Instead of queueing build for downstream projects right when invalidating project, do it after build for invalidated project is complete"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/5553f36c9da286befeeee8250fc8668dc8c4ed21",
+    "sha": "5553f36c9da286befeeee8250fc8668dc8c4ed21"
+  },
+  {
+    "commit": {
+      "message": "Handle promise handler block bodies with no return and other cleanup"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/906fbae37b2310dcb3b5d1bc3b36c763cd957846",
+    "sha": "906fbae37b2310dcb3b5d1bc3b36c763cd957846"
+  },
+  {
+    "commit": { "message": "Add and update tests" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/95e5f7d55a5a75581093024b5c8419625db2ff9b",
+    "sha": "95e5f7d55a5a75581093024b5c8419625db2ff9b"
+  },
+  {
+    "commit": { "message": "Handle circular project references" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/ef2024a487e2178f8978e7a7cefc4db92becdb0d",
+    "sha": "ef2024a487e2178f8978e7a7cefc4db92becdb0d"
+  },
+  {
+    "commit": {
+      "message": "Test case to verify the non local change doesnt build referencing projects"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/0319f103f231cc69a667fc7ec20b298ffd268872",
+    "sha": "0319f103f231cc69a667fc7ec20b298ffd268872"
+  },
+  {
+    "commit": {
+      "message": "Handle prepend output to be emitted in downstream project even if declaration file doesnt change"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/5696384a9fd23d5fcbc93e8bd80eb791f0962ab9",
+    "sha": "5696384a9fd23d5fcbc93e8bd80eb791f0962ab9"
+  },
+  {
+    "commit": { "message": "Report all project errors on incremental compile" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/b8f33f6a35e6659912f39055c4844e786d581c86",
+    "sha": "b8f33f6a35e6659912f39055c4844e786d581c86"
+  },
+  {
+    "commit": {
+      "message": "Use existing identifier when possible for renaming functions"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/905578cf371ad287bf3b975ecdb8c4a43c20270b",
+    "sha": "905578cf371ad287bf3b975ecdb8c4a43c20270b"
+  },
+  {
+    "commit": { "message": "Add and update tests" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/504b5f298542236b902892d6af66b4eab2cc966c",
+    "sha": "504b5f298542236b902892d6af66b4eab2cc966c"
+  },
+  {
+    "commit": { "message": "Respond to CR" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/d12110d3e5fe2682fa9f89718c033d975924d306",
+    "sha": "d12110d3e5fe2682fa9f89718c033d975924d306"
+  },
+  {
+    "commit": { "message": "Remove unnecessary case" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/e700022cef4dbee7b10d44f91d0320d2a89d8922",
+    "sha": "e700022cef4dbee7b10d44f91d0320d2a89d8922"
+  },
+  {
+    "commit": { "message": "Refactoring" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/37c3c5d8bb165dd5c08e0789c1b08184cc99cc9d",
+    "sha": "37c3c5d8bb165dd5c08e0789c1b08184cc99cc9d"
+  },
+  {
+    "commit": { "message": "Unify the commandline parsing worker" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/0d60348e45035ffacb775f8e1b4621ea7d1eb562",
+    "sha": "0d60348e45035ffacb775f8e1b4621ea7d1eb562"
+  },
+  {
+    "commit": {
+      "message": "Enable listFiles and listEmittedFiles as build option"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/4cf746cdc40f822efcb664e97ea46263bc3cb025",
+    "sha": "4cf746cdc40f822efcb664e97ea46263bc3cb025"
+  },
+  {
+    "commit": {
+      "message": "Add test for preserveWatchOutput on command line\n#26873"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/4ed63e52ef130ee82e2191769985fa162c2154f6",
+    "sha": "4ed63e52ef130ee82e2191769985fa162c2154f6"
+  },
+  {
+    "commit": {
+      "message": "Instead of watching individual script infos, watch the node modules folder for script infos in node modules"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/e2edb696385c2992b8174dc27312569d4375105f",
+    "sha": "e2edb696385c2992b8174dc27312569d4375105f"
+  },
+  {
+    "commit": { "message": "Fix watch of project with project references" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/ea67e3ac563f51568c3a71cfd7c68f1d0a08dda8",
+    "sha": "ea67e3ac563f51568c3a71cfd7c68f1d0a08dda8"
+  },
+  {
+    "commit": { "message": "Add clarifying comments" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/57a6dbd6fa7715e3176339743b30c1de7ed55d73",
+    "sha": "57a6dbd6fa7715e3176339743b30c1de7ed55d73"
+  },
+  {
+    "commit": {
+      "message": "For completion in string literal union, don't include strings already in the union (#26755)"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/009dc0f1b9a624a535dd5f5f3ccc2b52536231f7",
+    "sha": "009dc0f1b9a624a535dd5f5f3ccc2b52536231f7"
+  },
+  {
+    "commit": {
+      "message": "Fix bug: VariableDeclaration may have SemanticMeaning.All if an `@enum` in JS (#27085)"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/95c1570c4b1156333980b35745722aa3ef85c4fd",
+    "sha": "95c1570c4b1156333980b35745722aa3ef85c4fd"
+  },
+  {
+    "commit": {
+      "message": "Merge pull request #26930 from uniqueiniquity/onlyReportExpectedPromiseArgs\n\nOnly perform async code fix if it can successfully refactor all parts"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/13deedf841e760fd0c6d94b470aa5f0e11dda5c7",
+    "sha": "13deedf841e760fd0c6d94b470aa5f0e11dda5c7"
+  },
+  {
+    "commit": {
+      "message": "Use separate map with smaller scope to track renames"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/98055ad54089faae5ed7f00747dfb985679d8b42",
+    "sha": "98055ad54089faae5ed7f00747dfb985679d8b42"
+  },
+  {
+    "commit": {
+      "message": "Merge pull request #26135 from Microsoft/watchDirectoryOfNodeModulesScriptInfo\n\nInstead of watching individual script infos, watch the node modules folder for script infos in node modules"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/b5639786bdddd2ba97a9c41feecddccb40d3b46c",
+    "sha": "b5639786bdddd2ba97a9c41feecddccb40d3b46c"
+  },
+  {
+    "commit": { "message": "Merge branch 'master' into asyncCatchUniqueNames" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/0e985eb34282ff61bc1a3a71856ae9b427311e82",
+    "sha": "0e985eb34282ff61bc1a3a71856ae9b427311e82"
+  },
+  {
+    "commit": {
+      "message": "Merge pull request #27062 from Microsoft/tsbuildWatchImprovements\n\nMultiple improvements to watching with --build option"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/47f311ac03dc698210c4d9818c98750b196a826a",
+    "sha": "47f311ac03dc698210c4d9818c98750b196a826a"
+  },
+  {
+    "commit": { "message": "Make parseCommandLineWorker non generic" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/513a16264b42849fd0160f28763a533ad15a1f26",
+    "sha": "513a16264b42849fd0160f28763a533ad15a1f26"
+  },
+  {
+    "commit": {
+      "message": "Merge branch 'master' into commonCompilerOptionsWithBuild"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/ebb89ba50ce799306241815ebf07064c2c384493",
+    "sha": "ebb89ba50ce799306241815ebf07064c2c384493"
+  },
+  {
+    "commit": {
+      "message": "Merge pull request #27078 from Microsoft/commonCompilerOptionsWithBuild\n\nParse selected command line options with build and use them as base for solution building"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/e547cdf8e361af1d5e7db4e92e5fa50c1eb5e0ee",
+    "sha": "e547cdf8e361af1d5e7db4e92e5fa50c1eb5e0ee"
+  },
+  {
+    "commit": {
+      "message": "Merge branch 'master' into watchAPIAndProjectReferences"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/40d33c809ad6d4537f98779d61c8d4372aa1cc97",
+    "sha": "40d33c809ad6d4537f98779d61c8d4372aa1cc97"
+  },
+  {
+    "commit": { "message": "PR feedback" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/20f671ede2d9f2eb4cd4088e4b36aeed9bd0472f",
+    "sha": "20f671ede2d9f2eb4cd4088e4b36aeed9bd0472f"
+  },
+  {
+    "commit": {
+      "message": "Merge pull request #27031 from uniqueiniquity/asyncCatchUniqueNames\n\nEnsure async code fix renaming can do more than one rename"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/bce34ada8fbc1aedcd800143b276187ed42ed017",
+    "sha": "bce34ada8fbc1aedcd800143b276187ed42ed017"
+  },
+  {
+    "commit": { "message": "Fix the usage of createProgram in tsc" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/c63d58148a8abaf21f59a4f2bdf65ffa2372e635",
+    "sha": "c63d58148a8abaf21f59a4f2bdf65ffa2372e635"
+  },
+  {
+    "commit": {
+      "message": "Revert the API change to resolveProjectReferencePath introduced in #27062"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/d6ffdde059e92173d7dd4c05258198dce71c2936",
+    "sha": "d6ffdde059e92173d7dd4c05258198dce71c2936"
+  },
+  {
+    "commit": {
+      "message": "Fixing react defaultize+generic default props interaction (#27088)\n\n* Add repro for fixed issue\r\n\r\n* Fix JSX propagating flags and contextual types\r\n\r\n* Accept slightly changed baselines\r\n\r\n* Add modern react.d.ts and regression test"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/4eb59a2d77acde13d808ec302f6a28f4fa49aa01",
+    "sha": "4eb59a2d77acde13d808ec302f6a28f4fa49aa01"
+  },
+  {
+    "commit": { "message": "Introduce boolean literal freshness (#27042)" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/20eafb5b742e503da687e8186b89eb44bf526afb",
+    "sha": "20eafb5b742e503da687e8186b89eb44bf526afb"
+  },
+  {
+    "commit": {
+      "message": "Use qutemarks around new instead of ticks around `new` in diagnostic (#27106)\n\n* Use qutemarks around new instead of ticks\r\n\r\n* Accept baselines"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/359930a677afad1002519a0cf2de7f865bdc1681",
+    "sha": "359930a677afad1002519a0cf2de7f865bdc1681"
+  },
+  {
+    "commit": {
+      "message": "Report diagnostic on expression name if it exists"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/2c881fd90a035d1c4a2f46629441691287e9de40",
+    "sha": "2c881fd90a035d1c4a2f46629441691287e9de40"
+  },
+  {
+    "commit": { "message": "Add test" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/853afd9d56a803fce4c346ebb1bce01b36c0b013",
+    "sha": "853afd9d56a803fce4c346ebb1bce01b36c0b013"
+  },
+  {
+    "commit": { "message": "Handle function assigned to binding pattern" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/9e1a05c9eceec2faf98e23e41a960f024272a32e",
+    "sha": "9e1a05c9eceec2faf98e23e41a960f024272a32e"
+  },
+  {
+    "commit": { "message": "Add test" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/32cb9ece8b4d28d983c4dc5f075ae505d9d35b81",
+    "sha": "32cb9ece8b4d28d983c4dc5f075ae505d9d35b81"
+  },
+  {
+    "commit": {
+      "message": "Merge pull request #27100 from Microsoft/revertResolveProjectReferencePathAPIChange\n\nRevert the API change to resolveProjectReferencePath introduced in #27062"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/1d22e03db010ae5a790532f9e2f27b84d1022659",
+    "sha": "1d22e03db010ae5a790532f9e2f27b84d1022659"
+  },
+  {
+    "commit": {
+      "message": "Merge pull request #27082 from Microsoft/watchAPIAndProjectReferences\n\nFix tsc watch and watch API for a project that has project references"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/e4718564e5b2c1f2e7bbef27fc480fd8172dfdc0",
+    "sha": "e4718564e5b2c1f2e7bbef27fc480fd8172dfdc0"
+  },
+  {
+    "commit": {
+      "message": "Use head message at top level of elaboration if elaborating via possible call (#27107)\n\n* Use head message at top level of elaboration if elaborating via possible call\r\n\r\n* Accept updated baseline"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/921863eb319d31f19204510d090d1bf4186e02a9",
+    "sha": "921863eb319d31f19204510d090d1bf4186e02a9"
+  },
+  {
+    "commit": {
+      "message": "Merge pull request #27109 from uniqueiniquity/diagnosticLocation\n\nReport async code fix diagnostic on name whenever it exists"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/70ce7abe12f60d34d391350fa6c51b379ae851a9",
+    "sha": "70ce7abe12f60d34d391350fa6c51b379ae851a9"
+  },
+  {
+    "commit": {
+      "message": "Fix cross-file merge of assignment decl valueDeclaration (#26918)\n\n* Fix cross-file merge of assignment decl valueDeclaration\r\n\r\nPreviously mergeSymbol in the checker always updated valueDeclaration if\r\ntarget.valueDeclaration was an assignment declaration. The binder only\r\nupdates target.valueDeclaration if it is an assignment declaration and\r\nsource.valueDeclaration is *not* an assignment declaration. Now the\r\nchecker behaves the same way as the binder.\r\n\r\n* Update baselines\r\n\r\n* Add a fix for #27099\r\n\r\nMakes commonjs merge with globals when appropriate.\r\n\r\n* Add a separate jsGlobalAugmentations table\r\n\r\nInstead of trying to filter these augmentations out of the normal symbol\r\ntable of commonjs modules."
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/394ee31a56c40033f31a3a8461ec267463033194",
+    "sha": "394ee31a56c40033f31a3a8461ec267463033194"
+  },
+  {
+    "commit": {
+      "message": "fix getExtendedConfig in commandLineParser\n\n* remove invalid assertion\n* fix invalid array spread on possibly undefined value\n* only add unique files to extendedSourceFiles, preventing the array from growing infinitely"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/78d221993b2c4c011834e094d9581acdc5cd4ef4",
+    "sha": "78d221993b2c4c011834e094d9581acdc5cd4ef4"
+  },
+  {
+    "commit": { "message": "Correct falsiness for {} empty object type" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/acb8b1f65fbb59510c007586307ee3c9206c0b65",
+    "sha": "acb8b1f65fbb59510c007586307ee3c9206c0b65"
+  },
+  {
+    "commit": { "message": "Fix resulting issue in compiler" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/46de5067b038536545dd9d7f956971e9160d15e8",
+    "sha": "46de5067b038536545dd9d7f956971e9160d15e8"
+  },
+  {
+    "commit": { "message": "LEGO: check in for master to temporary branch." },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/7cc77105033b6c75debb22e7f072d8ff7eca222c",
+    "sha": "7cc77105033b6c75debb22e7f072d8ff7eca222c"
+  },
+  {
+    "commit": {
+      "message": "LEGO: Merge pull request 27145\n\nLEGO: Merge pull request 27145"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/c615718c3dbb901c23961a325b1de8ac59705089",
+    "sha": "c615718c3dbb901c23961a325b1de8ac59705089"
+  },
+  {
+    "commit": { "message": "Accept new baselines" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/92c17cebcb86a1b2ca0086af02aa7e93d2731c0c",
+    "sha": "92c17cebcb86a1b2ca0086af02aa7e93d2731c0c"
+  },
+  {
+    "commit": {
+      "message": "Run callback as expression statement when no arg to assign to exists"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/f9072621a99f3708320e898cea25fe17705aca01",
+    "sha": "f9072621a99f3708320e898cea25fe17705aca01"
+  },
+  {
+    "commit": { "message": "Add test" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/0016fd72f749f25561a4d70ad36978d48b3505c2",
+    "sha": "0016fd72f749f25561a4d70ad36978d48b3505c2"
+  },
+  {
+    "commit": {
+      "message": "Fix bugs: Replace SourceFile if '--noUnusedLabels' changed (#27060)\n\n* Fix bugs: Replace SourceFile if '--noUnusedLabels' changed\r\n\r\n* Use properties on CommandLineOptionBase\r\n\r\n* Handle \"alwaysStrict\" and better categorize options\r\n\r\n* Properly handle \"strict\"\r\n\r\n* Code review\r\n\r\n* fix test"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/a57467a317e0cc588d3b38a744df6d943f45e66e",
+    "sha": "a57467a317e0cc588d3b38a744df6d943f45e66e"
+  },
+  {
+    "commit": {
+      "message": "Never escape string literals from textChanges (#26971)\n\n* Never escape string literals from textChanges\r\n\r\n* Use `boolean | undefined`"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/e710645bf95ff0cc90d3d13d3c15a9cf1e326ae5",
+    "sha": "e710645bf95ff0cc90d3d13d3c15a9cf1e326ae5"
+  },
+  {
+    "commit": {
+      "message": "Wrap expressions returned from promises in awaits when appropriate"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/1b9507ad06417036f2ba63b68dc0071d79ed4ae8",
+    "sha": "1b9507ad06417036f2ba63b68dc0071d79ed4ae8"
+  },
+  {
+    "commit": { "message": "Add tests" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/ad43020c8b8386a81d9766d11d6a46df1ecbd87b",
+    "sha": "ad43020c8b8386a81d9766d11d6a46df1ecbd87b"
+  },
+  {
+    "commit": {
+      "message": "Builder to use project reference redirects to output in the dependencies instead of source files"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/aac961e60db0884e74c33571678a40057f04f6f2",
+    "sha": "aac961e60db0884e74c33571678a40057f04f6f2"
+  },
+  {
+    "commit": {
+      "message": "Fix the project reference verification to include json source file version check"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/b6129b452ff2e2a409eea01d4232229734f3abeb",
+    "sha": "b6129b452ff2e2a409eea01d4232229734f3abeb"
+  },
+  {
+    "commit": { "message": "Simply override extendedSourceFiles array" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/f71030f011b2918033f529a9ff582622665e8cde",
+    "sha": "f71030f011b2918033f529a9ff582622665e8cde"
+  },
+  {
+    "commit": {
+      "message": "Handle out and outFile options correctly in tsbuild"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/a5fd3e91761b27780985bbdb24ce0d7f1b7d15ee",
+    "sha": "a5fd3e91761b27780985bbdb24ce0d7f1b7d15ee"
+  },
+  {
+    "commit": {
+      "message": "Definite assignment checking for expando properties (#27128)"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/989a717b04f3c23d968f727f84d72af039c63f8a",
+    "sha": "989a717b04f3c23d968f727f84d72af039c63f8a"
+  },
+  {
+    "commit": { "message": "Add tests" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/eb06af19013e0265895d446b0b9f177dcf3541fa",
+    "sha": "eb06af19013e0265895d446b0b9f177dcf3541fa"
+  },
+  {
+    "commit": { "message": "Accept new baselines" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/17080eb58f27a75cc2bb8e21308b7990d3751849",
+    "sha": "17080eb58f27a75cc2bb8e21308b7990d3751849"
+  },
+  {
+    "commit": {
+      "message": "Fix non-toplevel prototype assignment (#27096)\n\n* Fix non-toplevel prototype assignment\r\n\r\nbinder was using the wrong node to lookup the containing class type for\r\nprototype assignment, so it incorrectly put the prototype declaration on\r\nthe class' symbol.\r\n\r\nThis correction to the binder in turn required a change in\r\ngetJSClassType in the checker. It now has to look at the \"prototype\"\r\nproperty for the prototype instead of looking on the class symbol's exports\r\n(which makes no sense).\r\n\r\n* Refactor per PR suggestion"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/c9f190283ed2f671c519e0e8af410bee6958c472",
+    "sha": "c9f190283ed2f671c519e0e8af410bee6958c472"
+  },
+  {
+    "commit": {
+      "message": "Fix bug: Get mapped location of definition for findAllReferencesFull (#27113)"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/bfc00935dfbfdcd34be3dfe52d3afe5f65bb0edb",
+    "sha": "bfc00935dfbfdcd34be3dfe52d3afe5f65bb0edb"
+  },
+  {
+    "commit": { "message": "Update user baselines (#27141)" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/cd5b9fa7dd65ac0f76d921cb968e44d5069fb553",
+    "sha": "cd5b9fa7dd65ac0f76d921cb968e44d5069fb553"
+  },
+  {
+    "commit": {
+      "message": "No longer specially recognize underscore and update baselines"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/830b3877651d08f1844332c2f8cd89a9dc16ccf2",
+    "sha": "830b3877651d08f1844332c2f8cd89a9dc16ccf2"
+  },
+  {
+    "commit": {
+      "message": "Include triggerSpan in protocol.RenameInfo (#27160)"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/fc54a2c0a7cf31f9f149ee52ae809cdd1333ff00",
+    "sha": "fc54a2c0a7cf31f9f149ee52ae809cdd1333ff00"
+  },
+  {
+    "commit": {
+      "message": "Merge pull request #26866 from NMinhNguyen/allowSyntheticDefaultImports-if-esModuleInterop\n\nEnable allowSyntheticDefaultImports if esModuleInterop is enabled"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/a5326e68d0456de0d1930253d3af6c3982661a10",
+    "sha": "a5326e68d0456de0d1930253d3af6c3982661a10"
+  },
+  {
+    "commit": {
+      "message": "Fix bug where array element is undefined (#26433)\n\n* Fix bug where array element is undefined\r\n\r\n* Better fix"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/bc709a87adde465c6c2bba450e60cdae4c712de1",
+    "sha": "bc709a87adde465c6c2bba450e60cdae4c712de1"
+  },
+  {
+    "commit": { "message": "Improve indexed access inferences (#27015)" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/c3b4f724984d70c50e504625d7e9c931837a590a",
+    "sha": "c3b4f724984d70c50e504625d7e9c931837a590a"
+  },
+  {
+    "commit": {
+      "message": "Allow drawing inferences to conditional type branches (#27012)\n\n* Allow drawing inferences to conditional type branches\r\n\r\n* Fix lint"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/a55c0b7df991fbc458d094c891070972e1ff7b8b",
+    "sha": "a55c0b7df991fbc458d094c891070972e1ff7b8b"
+  }
+]

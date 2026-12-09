@@ -1,0 +1,37 @@
+[
+  {
+    "name": "CODEOWNERS",
+    "type": "file",
+    "path": ".github/CODEOWNERS",
+    "sha": "0df31faec70c896744eebd85404be8573bedb55a",
+    "size": 20
+  },
+  {
+    "name": "ISSUE_TEMPLATE",
+    "type": "dir",
+    "path": ".github/ISSUE_TEMPLATE",
+    "sha": "58a1cf402da5e9156e56a7a9c943885af297013c",
+    "size": 0
+  },
+  {
+    "name": "PULL_REQUEST_TEMPLATE.md",
+    "type": "file",
+    "path": ".github/PULL_REQUEST_TEMPLATE.md",
+    "sha": "1baf3f5b988b7b95a42fcddc0606ef34dff41f59",
+    "size": 375
+  },
+  {
+    "name": "renovate.json",
+    "type": "file",
+    "path": ".github/renovate.json",
+    "sha": "2b9376802268ac77f99243a61fee41320bc1f49a",
+    "size": 325
+  },
+  {
+    "name": "workflows",
+    "type": "dir",
+    "path": ".github/workflows",
+    "sha": "616bf61fb39aa6583aaa327bf5bc046de698adb2",
+    "size": 0
+  }
+]

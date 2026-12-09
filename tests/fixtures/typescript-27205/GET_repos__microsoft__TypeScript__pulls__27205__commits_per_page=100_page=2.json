@@ -1,0 +1,248 @@
+[
+  {
+    "commit": {
+      "message": "convertToAsyncFunction: Reduce casts in getTransformationBody (#27158)"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/4e3e8f5ea718e0864cce0b03efa388c7f52b2bcd",
+    "sha": "4e3e8f5ea718e0864cce0b03efa388c7f52b2bcd"
+  },
+  {
+    "commit": {
+      "message": "When renaming module, ensure rename span is just the last component of the path (#27151)"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/cfd0a62357b39e2d70213dde6ee7985245748309",
+    "sha": "cfd0a62357b39e2d70213dde6ee7985245748309"
+  },
+  {
+    "commit": {
+      "message": "Merge pull request #27155 from Microsoft/fixIncrementalWatchProjectWithReferences\n\nFix incremental watch when project built has project references"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/e3026b0eb31f4cf1b8e5ffa973f085f47d980975",
+    "sha": "e3026b0eb31f4cf1b8e5ffa973f085f47d980975"
+  },
+  {
+    "commit": { "message": "Respond to CR" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/1a3ff452c1d8a9f2974297b5e87e35f6d38ae996",
+    "sha": "1a3ff452c1d8a9f2974297b5e87e35f6d38ae996"
+  },
+  {
+    "commit": { "message": "Add baseline" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/e90679ce6bbfa18a6416103a4b6e71729c02c7c8",
+    "sha": "e90679ce6bbfa18a6416103a4b6e71729c02c7c8"
+  },
+  {
+    "commit": { "message": "Stop creating empty identifier name" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/099586937751ae4ced5b3471804d6bf760b8e11f",
+    "sha": "099586937751ae4ced5b3471804d6bf760b8e11f"
+  },
+  {
+    "commit": {
+      "message": "Fix enum tag circular references (#27161)\n\n* Fix enum tag circular references\r\n\r\nAlso, don't try to resolve enum tag types in Typescript.\r\n\r\n* Improve comment"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/59e4770a512038f795680383f4854f7d1e79b375",
+    "sha": "59e4770a512038f795680383f4854f7d1e79b375"
+  },
+  {
+    "commit": {
+      "message": "Merge pull request #26851 from ajafff/assert-compilerhost-readdirectory\n\nAssert CompilerHost.readDiretory for projectReferences with include"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/8ca01dfc9f2fc4a0223831a49c0f10e362db19b3",
+    "sha": "8ca01dfc9f2fc4a0223831a49c0f10e362db19b3"
+  },
+  {
+    "commit": {
+      "message": "Merge pull request #26935 from ajafff/abstract-baseclass-property\n\nError accessing abstract property in constructor of abstract subclass"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/ba76a8412f5f2d08f411c4f091e42917c44e8f85",
+    "sha": "ba76a8412f5f2d08f411c4f091e42917c44e8f85"
+  },
+  {
+    "commit": {
+      "message": "Ensure name for callback is generated even when it has no args"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/a73b561dd3b4e7eae48fbf8e30b4aec5022424e3",
+    "sha": "a73b561dd3b4e7eae48fbf8e30b4aec5022424e3"
+  },
+  {
+    "commit": { "message": "Add test" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/76b0b2f1e8fc12757939fe14800317f317a5acba",
+    "sha": "76b0b2f1e8fc12757939fe14800317f317a5acba"
+  },
+  {
+    "commit": {
+      "message": "Merge pull request #27139 from ajafff/config-extends\n\nfix getExtendedConfig in commandLineParser"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/577ee4910643c177fdcbdd7a5e21b49e3d87cc13",
+    "sha": "577ee4910643c177fdcbdd7a5e21b49e3d87cc13"
+  },
+  {
+    "commit": {
+      "message": "Stop adding name of function being fixed and update baseline"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/b2378ca40ca4aa29c9dd08d4dc1b1a53e45f7f64",
+    "sha": "b2378ca40ca4aa29c9dd08d4dc1b1a53e45f7f64"
+  },
+  {
+    "commit": {
+      "message": "Merge branch 'master' into promisesAndUnderscores"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/0cb9fd62bae285b160d8dbe855397c014ae7a30f",
+    "sha": "0cb9fd62bae285b160d8dbe855397c014ae7a30f"
+  },
+  {
+    "commit": {
+      "message": "Elaborate into arrow return expressions and array types (#27040)\n\n* Dive into simple arrow functions when elaborating errors\r\n\r\n* Dive into array literals as though they were tuples when elaborating, if possible\r\n\r\n* Make parameter required\r\n\r\n* Remove misleading errors by deeply tuplefying\r\n\r\n* Remove lib related spans"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/f6321bf6d5bcb020e17ec7be7dcfc8c5d30da22c",
+    "sha": "f6321bf6d5bcb020e17ec7be7dcfc8c5d30da22c"
+  },
+  {
+    "commit": {
+      "message": "Implement readDirectory on the watch mode CompilerHost"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/e7cf9994ce0f4456016cf18ed96323459ef11e69",
+    "sha": "e7cf9994ce0f4456016cf18ed96323459ef11e69"
+  },
+  {
+    "commit": {
+      "message": "Merge pull request #27170 from weswigham/fix-build-assert\n\nImplement readDirectory on the watch mode CompilerHost"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/83fe1ead04545d9dce8d4a45e6619134d00a5248",
+    "sha": "83fe1ead04545d9dce8d4a45e6619134d00a5248"
+  },
+  {
+    "commit": { "message": "Add traceResolution option to build options" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/b6d90841c9d9dd97d80d3a367a283a020cc9857a",
+    "sha": "b6d90841c9d9dd97d80d3a367a283a020cc9857a"
+  },
+  {
+    "commit": {
+      "message": "Use originalFileName (fileName of input project reference file) to resolve module/typereferences/reference paths in it instead of output decl file path\nThis also ensures that originalFileName, resolvedPath are set correctly even when we are reusing program structure\nFixes #26036"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/d51b8d940c59449e976daa4b2aa7b89d4c96e9bb",
+    "sha": "d51b8d940c59449e976daa4b2aa7b89d4c96e9bb"
+  },
+  {
+    "commit": { "message": "deny using allowJs option with composite" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/c510df1a53b4b549f3c343092e9be132f5bc025f",
+    "sha": "c510df1a53b4b549f3c343092e9be132f5bc025f"
+  },
+  {
+    "commit": { "message": "allow using declarationDir with composite option" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/d11117829d09bde9db4027dbdad35c8967362870",
+    "sha": "d11117829d09bde9db4027dbdad35c8967362870"
+  },
+  {
+    "commit": { "message": "use getEmitDeclarations helper" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/5b5af23b4196364a66a00eff58be8e57d92d8477",
+    "sha": "5b5af23b4196364a66a00eff58be8e57d92d8477"
+  },
+  {
+    "commit": {
+      "message": "Merge branch 'master' into fixEmptyObjectFalsiness"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/c0eb742cf3ec753c142b59ec28fe8d3110314494",
+    "sha": "c0eb742cf3ec753c142b59ec28fe8d3110314494"
+  },
+  {
+    "commit": {
+      "message": "Merge pull request #27156 from uniqueiniquity/promisesAndUnderscores\n\nAsync code fix issues concerning underscores and nested promises"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/e40ce24f8f470f3be0dc9e05774abc4f0336d4dd",
+    "sha": "e40ce24f8f470f3be0dc9e05774abc4f0336d4dd"
+  },
+  {
+    "commit": {
+      "message": "Merge pull request #27157 from Microsoft/fixEmptyObjectFalsiness\n\nFix empty object falsiness"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/6adb9d194f6dc17ec2ee0f5548bc27eb8022af70",
+    "sha": "6adb9d194f6dc17ec2ee0f5548bc27eb8022af70"
+  },
+  {
+    "commit": { "message": "Clean up for type precision and clarity" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/b484370dcc2c4d65625974ff27413976799ddb8b",
+    "sha": "b484370dcc2c4d65625974ff27413976799ddb8b"
+  },
+  {
+    "commit": { "message": "Update test name" },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/b850b3b88fe3fcc16c8c9a4aab3fcb789dcc0095",
+    "sha": "b850b3b88fe3fcc16c8c9a4aab3fcb789dcc0095"
+  },
+  {
+    "commit": {
+      "message": "Merge pull request #27176 from a-tarasyuk/bug/26786-no-error-when-using-allowjs-with-composite\n\n#26786: deny using allowJs option with composite"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/4009d1654badeb478e149565940679f7c62dff7c",
+    "sha": "4009d1654badeb478e149565940679f7c62dff7c"
+  },
+  {
+    "commit": {
+      "message": "Merge pull request #27188 from uniqueiniquity/miscAsyncFixes\n\nMiscellaneous async code fix fixes"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/cd28af0260b2935fb9a2472496d10099fa4c152e",
+    "sha": "cd28af0260b2935fb9a2472496d10099fa4c152e"
+  },
+  {
+    "commit": {
+      "message": "Merge pull request #27175 from a-tarasyuk/bug/error-using-declaration-dir-with-composite\n\n#26862: allow using declarationDir with composite option"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/7852cf7ed3f87a4fb11f85bc18627c8aaf6b23d9",
+    "sha": "7852cf7ed3f87a4fb11f85bc18627c8aaf6b23d9"
+  },
+  {
+    "commit": {
+      "message": "Detect the input file of referenced project with fileNames from parsed command\nFixes #25864 and #26054"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/0d5aeeef2267606245ce833734c7a0371ff93832",
+    "sha": "0d5aeeef2267606245ce833734c7a0371ff93832"
+  },
+  {
+    "commit": {
+      "message": "Add codefix to generate types for untyped module (#26588)"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/c57ff087d6b72f1ef5ffe54ab5c1b2710481bb94",
+    "sha": "c57ff087d6b72f1ef5ffe54ab5c1b2710481bb94"
+  },
+  {
+    "commit": {
+      "message": "Ensure all the usages of compilerOptions.declaration take into account compilerOptions.composite if needed."
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/4c047254e62797f12141597b4fafe8e7f0385729",
+    "sha": "4c047254e62797f12141597b4fafe8e7f0385729"
+  },
+  {
+    "commit": {
+      "message": "Merge pull request #27196 from Microsoft/declarationAndComposite\n\nEnsure all the usages of compilerOptions.declaration take into account compilerOptions.composite if needed"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/86f8ab127e6ec9eb4de8f20f9d8e7e054a37c668",
+    "sha": "86f8ab127e6ec9eb4de8f20f9d8e7e054a37c668"
+  },
+  {
+    "commit": {
+      "message": "Merge pull request #27172 from Microsoft/moduleResolutionWithOutDir\n\nUse originalFileName (fileName of input project reference file) to resolve module/typereferences/reference paths in it instead of output decl file path"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/865b3e786277233585e1586edba52bf837b61b71",
+    "sha": "865b3e786277233585e1586edba52bf837b61b71"
+  },
+  {
+    "commit": {
+      "message": "Merge branch 'master' into projectReferenceInputDetection"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/3c6c32bdfc60bec4079cf907e838b815f2e0ec96",
+    "sha": "3c6c32bdfc60bec4079cf907e838b815f2e0ec96"
+  },
+  {
+    "commit": {
+      "message": "Merge pull request #27195 from Microsoft/projectReferenceInputDetection\n\nDetect the input file of referenced project with fileNames from parsed command line"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/089b86af967ec0dcaa6d8d2ef6576e885605ecc5",
+    "sha": "089b86af967ec0dcaa6d8d2ef6576e885605ecc5"
+  },
+  {
+    "commit": {
+      "message": "Only report expando use-before-def for identical control flow containers (#27199)"
+    },
+    "html_url": "https://github.com/microsoft/TypeScript/commit/90d3f8b573e3372b71952379dea7f8fb3023f8f7",
+    "sha": "90d3f8b573e3372b71952379dea7f8fb3023f8f7"
+  }
+]

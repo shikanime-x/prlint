@@ -1,0 +1,212 @@
+{
+  "action": "opened",
+  "issue": {
+    "url": "https://api.github.com/repos/shikanime-x/prlint/issues/3",
+    "labels_url": "https://api.github.com/repos/shikanime-x/prlint/issues/3/labels{/name}",
+    "locked": false,
+    "updated_at": "2026-12-09T10:47:58Z",
+    "author_association": "MEMBER",
+    "body": "### Task\n\nAdd the module that turns a GitHub context into a pull request model: title,\nbody, labels, draft flag, base and head refs, additions, deletions, changed\nfiles, commit subjects, closing issues, and the resolved PR template.\nTemplate resolution mirrors GitHub's own: the repo's `.github/`, root and\n`docs/` locations first, then `\u003corg\u003e/.github`. Inputs are the event file\n(`GITHUB_EVENT_PATH`) or explicit `--repo` and `--pr`.\n\n### Definition of done\n\n- [ ] `prlint fetch --event-file \u003cevent.json\u003e` with `GITHUB_TOKEN` prints the model as JSON for a real PR in `shikanime-x/ghvfs`\n- [ ] `prlint fetch --repo shikanime-x/ghvfs --pr 24` prints the same model without an event file\n- [ ] the model carries title, body, labels, draft, base, head, additions, deletions, changed files, commit subjects and closing issue numbers\n- [ ] template resolution picks the repo-level template of `shikanime-x/ghvfs` and falls back to `shikanime-x/.github` for a repo without one\n- [ ] no template found anywhere is an explicit error, never an empty string\n- [ ] unit tests make no network call: every adapter branch runs against recorded fixtures\n- [ ] the client honors `HTTPS_PROXY`\n\n### References\n\nhttps://github.com/shikanime-x/ghvfs/pull/24\nhttps://github.com/shikanime-x/.github/blob/main/.github/PULL_REQUEST_TEMPLATE.md\n",
+    "closed_at": null,
+    "closed_by": null,
+    "comments": 0,
+    "comments_url": "https://api.github.com/repos/shikanime-x/prlint/issues/3/comments",
+    "created_at": "2026-12-09T10:47:52Z",
+    "title": "Add the pull request input adapter",
+    "html_url": "https://github.com/shikanime-x/prlint/issues/3",
+    "id": 6893447944,
+    "timeline_url": "https://api.github.com/repos/shikanime-x/prlint/issues/3/timeline",
+    "state_reason": null,
+    "state": "open",
+    "repository_url": "https://api.github.com/repos/shikanime-x/prlint",
+    "active_lock_reason": null,
+    "events_url": "https://api.github.com/repos/shikanime-x/prlint/issues/3/events",
+    "node_id": "I_kwDOWMu1Ks8AAAABmuGrCA",
+    "number": 3,
+    "performed_via_github_app": null,
+    "pinned_comment": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/shikanime-x/prlint/issues/3/reactions",
+      "+1": 0,
+      "-1": 0,
+      "confused": 0,
+      "eyes": 0,
+      "heart": 0,
+      "hooray": 0,
+      "laugh": 0,
+      "rocket": 0,
+      "total_count": 0
+    },
+    "assignee": {
+      "url": "https://api.github.com/users/yorha-operator",
+      "avatar_url": "https://avatars.githubusercontent.com/u/243783539?v=4",
+      "events_url": "https://api.github.com/users/yorha-operator/events{/privacy}",
+      "followers_url": "https://api.github.com/users/yorha-operator/followers",
+      "following_url": "https://api.github.com/users/yorha-operator/following{/other_user}",
+      "gists_url": "https://api.github.com/users/yorha-operator/gists{/gist_id}",
+      "gravatar_id": "",
+      "html_url": "https://github.com/yorha-operator",
+      "id": 243783539,
+      "login": "yorha-operator",
+      "node_id": "U_kgDODofXcw",
+      "organizations_url": "https://api.github.com/users/yorha-operator/orgs",
+      "received_events_url": "https://api.github.com/users/yorha-operator/received_events",
+      "repos_url": "https://api.github.com/users/yorha-operator/repos",
+      "site_admin": false,
+      "starred_url": "https://api.github.com/users/yorha-operator/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/yorha-operator/subscriptions",
+      "type": "User",
+      "user_view_type": "public"
+    },
+    "status": { "name": "Todo", "category": "planned", "id": 3 },
+    "sub_issues_summary": {
+      "completed": 0,
+      "percent_completed": 0,
+      "total": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 1,
+      "blocking": 2,
+      "total_blocked_by": 1,
+      "total_blocking": 2
+    },
+    "type": {
+      "name": "Feature",
+      "color": "blue",
+      "created_at": "2026-11-17T10:28:52Z",
+      "description": "A request, idea, or new functionality",
+      "id": 942535673,
+      "is_enabled": true,
+      "node_id": "IT_kwDOFVNh8c44LfP5",
+      "updated_at": "2026-11-17T10:28:52Z"
+    },
+    "user": { "type": "User", "id": 243783539, "login": "yorha-operator" },
+    "labels": [
+      {
+        "name": "enhancement",
+        "url": "https://api.github.com/repos/shikanime-x/prlint/labels/enhancement",
+        "archived_at": null,
+        "archived_by": null,
+        "color": "a2eeef",
+        "default": true,
+        "description": "New feature or request",
+        "id": 13405084637,
+        "node_id": "LA_kwDOWMu1Ks8AAAADHwFb3Q"
+      }
+    ],
+    "milestone": {
+      "url": "https://api.github.com/repos/shikanime-x/prlint/milestones/1",
+      "node_id": "MI_kwDOWMu1Ks4BNrLA",
+      "number": 1,
+      "created_at": "2026-12-09T10:47:25Z",
+      "updated_at": "2026-12-09T12:19:08Z",
+      "description": "A Rust CLI and GitHub Action that fails the PR check when metadata or the body template breaks org policy.",
+      "due_on": null,
+      "closed_issues": 1,
+      "labels_url": "https://api.github.com/repos/shikanime-x/prlint/milestones/1/labels",
+      "html_url": "https://github.com/shikanime-x/prlint/milestone/1",
+      "closed_at": null,
+      "id": 20361920,
+      "open_issues": 8,
+      "state": "open",
+      "title": "prlint",
+      "creator": {
+        "url": "https://api.github.com/users/yorha-operator",
+        "avatar_url": "https://avatars.githubusercontent.com/u/243783539?v=4",
+        "events_url": "https://api.github.com/users/yorha-operator/events{/privacy}",
+        "followers_url": "https://api.github.com/users/yorha-operator/followers",
+        "following_url": "https://api.github.com/users/yorha-operator/following{/other_user}",
+        "gists_url": "https://api.github.com/users/yorha-operator/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/yorha-operator",
+        "id": 243783539,
+        "login": "yorha-operator",
+        "node_id": "U_kgDODofXcw",
+        "organizations_url": "https://api.github.com/users/yorha-operator/orgs",
+        "received_events_url": "https://api.github.com/users/yorha-operator/received_events",
+        "repos_url": "https://api.github.com/users/yorha-operator/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/yorha-operator/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/yorha-operator/subscriptions",
+        "type": "User",
+        "user_view_type": "public"
+      }
+    },
+    "assignees": [
+      {
+        "url": "https://api.github.com/users/yorha-operator",
+        "avatar_url": "https://avatars.githubusercontent.com/u/243783539?v=4",
+        "events_url": "https://api.github.com/users/yorha-operator/events{/privacy}",
+        "followers_url": "https://api.github.com/users/yorha-operator/followers",
+        "following_url": "https://api.github.com/users/yorha-operator/following{/other_user}",
+        "gists_url": "https://api.github.com/users/yorha-operator/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/yorha-operator",
+        "id": 243783539,
+        "login": "yorha-operator",
+        "node_id": "U_kgDODofXcw",
+        "organizations_url": "https://api.github.com/users/yorha-operator/orgs",
+        "received_events_url": "https://api.github.com/users/yorha-operator/received_events",
+        "repos_url": "https://api.github.com/users/yorha-operator/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/yorha-operator/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/yorha-operator/subscriptions",
+        "type": "User",
+        "user_view_type": "public"
+      }
+    ],
+    "issue_field_values": [
+      {
+        "data_type": "single_select",
+        "issue_field_id": 50023442,
+        "issue_field_name": "Priority",
+        "node_id": "IFSSV_kgDOAV8aVQ",
+        "single_select_option": {
+          "name": "High",
+          "color": "red",
+          "id": 87585765
+        },
+        "value": 87585765
+      },
+      {
+        "data_type": "date",
+        "issue_field_id": 50023444,
+        "issue_field_name": "Start date",
+        "node_id": "IFDV_kgDOAV8aVw",
+        "value": "2026-12-09"
+      },
+      {
+        "data_type": "date",
+        "issue_field_id": 50023445,
+        "issue_field_name": "Target date",
+        "node_id": "IFDV_kgDOAV8aWA",
+        "value": "2026-12-11"
+      },
+      {
+        "data_type": "single_select",
+        "issue_field_id": 50023446,
+        "issue_field_name": "Effort",
+        "node_id": "IFSSV_kgDOAV8aVg",
+        "single_select_option": {
+          "name": "High",
+          "color": "red",
+          "id": 87585768
+        },
+        "value": 87585768
+      }
+    ]
+  },
+  "repository": {
+    "name": "prlint",
+    "archived": false,
+    "default_branch": "main",
+    "disabled": false,
+    "fork": false,
+    "full_name": "shikanime-x/prlint",
+    "html_url": "https://github.com/shikanime-x/prlint",
+    "id": 1489745194,
+    "node_id": "R_kgDOWMu1Kg",
+    "private": false,
+    "owner": { "type": "Organization", "id": 357786097, "login": "shikanime-x" }
+  }
+}
