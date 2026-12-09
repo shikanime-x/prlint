@@ -12,6 +12,9 @@ developer environment.
 - Enter the dev shell with `direnv allow` (or `nix develop`)
 - The shell provides cargo, clippy and rustfmt
 - Run `cargo fmt`, `cargo clippy` and `cargo test` before submitting
+- CI (`.github/workflows/ci.yaml`) runs `cargo fmt --check`,
+  `cargo clippy --all-targets -- -D warnings` and `cargo test` on every pull
+  request
 
 ## Commit Style
 
