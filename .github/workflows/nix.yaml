@@ -50,7 +50,7 @@ jobs:
           github_access_token: ${{ steps.createGithubAppToken.outputs.token || secrets.GITHUB_TOKEN }}
           install_url: https://releases.nixos.org/nix/nix-2.34.8/install
       - name: Push to Cachix
-        if: ${{ env.HAS_CACHIX != '' }}
+        if: ${{ env.HAS_CACHIX == 'true' }}
         uses: cachix/cachix-action@v17
         with:
           name: ${{ inputs['cachix-name'] }}
@@ -95,7 +95,7 @@ jobs:
           github_access_token: ${{ steps.createGithubAppToken.outputs.token || secrets.GITHUB_TOKEN }}
           install_url: https://releases.nixos.org/nix/nix-2.34.8/install
       - name: Push to Cachix
-        if: ${{ env.HAS_CACHIX != '' }}
+        if: ${{ env.HAS_CACHIX == 'true' }}
         uses: cachix/cachix-action@v17
         with:
           name: ${{ inputs['cachix-name'] }}
