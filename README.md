@@ -20,9 +20,31 @@ $ ./target/debug/prlint lint --config prlint.hujson
 ok: policy loaded
 ```
 
-`--format` selects the reporter (`text`, `json` or `github`) for the findings
-the lint rules emit. The rules land with the next units; until then `lint`
-only validates the policy.
+`--format` selects the reporter for the findings the rules emit: `text`
+prints `rule: message` per finding, `json` prints the findings as a JSON
+array and `github` prints one `::error` workflow command per finding.
+
+`prlint lint --input <file.json>` applies the `metadata` rules to a pull
+request model as `prlint fetch` prints it. Every broken rule is one finding
+named by its rule id; `lint` exits 0 without a finding and 1 otherwise.
+Without `--input`, `lint` only validates the policy.
+
+```console
+$ ./target/debug/prlint fetch --repo shikanime-x/prlint --pr 12 > pr.json
+$ ./target/debug/prlint lint --input pr.json; echo "exit $?"
+metadata/issue/required: no issue is closed by the pull request
+exit 1
+```
+
+The rule ids follow the policy keys: `metadata/title/max-length`,
+`metadata/title/pattern`, `metadata/title/forbid-prefix`,
+`metadata/title/matches-commit-subject`, `metadata/labels/required`,
+`metadata/labels/forbidden`, `metadata/size/max-files`,
+`metadata/size/max-additions`, `metadata/size/max-deletions` and
+`metadata/issue/required`. `matches-commit-subject` applies to a pull
+request with a single commit, whose subject the title must equal. A
+pattern that is empty or does not compile is a policy error (exit 2)
+reported with its path. The body rules are not applied by `lint` yet.
 
 `prlint fetch` prints a pull request and its resolved template as JSON. It
 reads `GITHUB_TOKEN`, honors `HTTPS_PROXY`, and takes a GitHub event file or
