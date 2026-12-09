@@ -74,7 +74,7 @@
         git-hooks.flakeModule
         treefmt-nix.flakeModule
       ];
-      perSystem = _: {
+      perSystem = { config, pkgs, ... }: {
         devenv.shells.default = {
           devenv.root = builtins.getEnv "PWD";
           imports = [
@@ -83,6 +83,27 @@
             devlib.devenvModules.rust
             devlib.devenvModules.shell
           ];
+          git-hooks.hooks.clippy =
+            let
+              toolchain = config.devenv.shells.default.languages.rust.toolchainPackage;
+              vendored = pkgs.rustPlatform.importCargoLock { lockFile = ./Cargo.lock; };
+              cargoConfig = pkgs.writeText "config.toml" ''
+                [source.crates-io]
+                replace-with = "vendored-sources"
+
+                [source.vendored-sources]
+                directory = "${vendored}"
+              '';
+            in
+            {
+              settings.offline = true;
+              package = pkgs.writeShellScriptBin "cargo-clippy" ''
+                export PATH="${toolchain}/bin:$PATH"
+                export CARGO_HOME="$(mktemp -d)"
+                ln -s ${cargoConfig} "$CARGO_HOME/config.toml"
+                exec ${toolchain}/bin/cargo-clippy "$@"
+              '';
+            };
         };
       };
       systems = [
