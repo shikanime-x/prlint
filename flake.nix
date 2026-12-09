@@ -18,7 +18,6 @@
 
     mk-shell-bin = {
       url = "github:rrbutani/nix-mk-shell-bin";
-      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     nix2container = {
