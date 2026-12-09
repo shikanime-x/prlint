@@ -43,7 +43,7 @@ jobs:
       # ("public key is not valid"). v31.10.7 ships 2.34.8; install_url
       # makes the pin explicit and deterministic.
       # Related: t_de8c05dd
-      - uses: cachix/install-nix-action@v31.10.7
+      - uses: cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877 # v32.1.0
         with:
           extra_nix_config: |
             extra-system-features = kvm
@@ -88,7 +88,7 @@ jobs:
           private-key: ${{ secrets.OPERATOR_PRIVATE_KEY }}
       # See checks job: pin Nix to 2.34.8.
       # Related: t_de8c05dd
-      - uses: cachix/install-nix-action@v31.10.7
+      - uses: cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877 # v32.1.0
         with:
           extra_nix_config: |
             extra-system-features = kvm
@@ -127,7 +127,7 @@ jobs:
           private-key: ${{ secrets.OPERATOR_PRIVATE_KEY }}
       # See checks job: pin Nix to 2.34.8.
       # Related: t_de8c05dd
-      - uses: cachix/install-nix-action@v31.10.7
+      - uses: cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877 # v32.1.0
         with:
           extra_nix_config: |
             extra-system-features = kvm
@@ -156,7 +156,7 @@ jobs:
           private-key: ${{ secrets.OPERATOR_PRIVATE_KEY }}
       # See checks job: pin Nix to 2.34.8.
       # Related: t_de8c05dd
-      - uses: cachix/install-nix-action@v31.10.7
+      - uses: cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877 # v32.1.0
         with:
           extra_nix_config: |
             extra-system-features = kvm
