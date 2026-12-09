@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "title": {
+      "max-length": 72,
+      "pattern": "^[A-Z].*[^.]$",
+      "forbid-prefix": "^(feat|fix|chore|docs|refactor|test|ci|build|perf|revert)(\\([^)]*\\))?!?:",
+      "matches-commit-subject": true
+    },
+    "labels": {
+      "required": ["bug", "enhancement", "documentation"],
+      "forbidden": []
+    },
+    "size": {
+      "max-files": 64,
+      "max-additions": 1500,
+      "max-deletions": 1500
+    },
+    "issue": { "required": true }
+  },
+  "body": {
+    "template": "repo",
+    "sections": {
+      "min-length": { "Why": 20, "What": 20, "Verification": 20, "References": 10 }
+    }
+  }
+}
