@@ -101,3 +101,5 @@ its path.
 The required body sections are the headings of the pull request template
 itself, verbatim and in order; `body.sections.min-length` only sets how much
 text each one needs.
+
+<!-- arm smoke -->
