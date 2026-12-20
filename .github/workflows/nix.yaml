@@ -57,11 +57,11 @@ jobs:
           authToken: ${{ secrets.CACHIX_AUTH_TOKEN }}
         env:
           HAS_CACHIX: ${{ inputs['cachix-name'] != '' && secrets.CACHIX_AUTH_TOKEN != '' }}
-      - uses: shikanime-studio/actions/checkout@v9
+      - uses: shikanime-studio/actions/checkout@828331746add6a711dcf500185900c0b5547f273 # v10.0.0
         with:
           github-token: ${{ steps.createGithubAppToken.outputs.token || secrets.GITHUB_TOKEN }}
       - id: direnv
-        uses: shikanime-studio/actions/direnv@ac9060c2c645f51ed2cebf86adca71f1d4611c96 # v9
+        uses: shikanime-studio/actions/direnv@828331746add6a711dcf500185900c0b5547f273 # v10.0.0
       - name: Run flake check
         run: nix flake check --accept-flake-config --no-pure-eval --system "${{ matrix.system }}"
         shell: bash
@@ -102,12 +102,12 @@ jobs:
           authToken: ${{ secrets.CACHIX_AUTH_TOKEN }}
         env:
           HAS_CACHIX: ${{ inputs['cachix-name'] != '' && secrets.CACHIX_AUTH_TOKEN != '' }}
-      - uses: shikanime-studio/actions/checkout@v9
+      - uses: shikanime-studio/actions/checkout@828331746add6a711dcf500185900c0b5547f273 # v10.0.0
         with:
           github-token: ${{ steps.createGithubAppToken.outputs.token || secrets.GITHUB_TOKEN }}
       - id: direnv
-        uses: shikanime-studio/actions/direnv@ac9060c2c645f51ed2cebf86adca71f1d4611c96 # v9
-      - uses: shikanime-studio/actions/nix/integration@v9
+        uses: shikanime-studio/actions/direnv@828331746add6a711dcf500185900c0b5547f273 # v10.0.0
+      - uses: shikanime-studio/actions/nix/integration@828331746add6a711dcf500185900c0b5547f273 # v10.0.0
         with:
           name: ${{ matrix.name }}
           system: ${{ matrix.system }}
@@ -133,11 +133,11 @@ jobs:
             extra-system-features = kvm
           github_access_token: ${{ steps.createGithubAppToken.outputs.token || secrets.GITHUB_TOKEN }}
           install_url: https://releases.nixos.org/nix/nix-2.34.8/install
-      - uses: shikanime-studio/actions/checkout@v9
+      - uses: shikanime-studio/actions/checkout@828331746add6a711dcf500185900c0b5547f273 # v10.0.0
         with:
           github-token: ${{ steps.createGithubAppToken.outputs.token || secrets.GITHUB_TOKEN }}
       - id: setup-checks-jobs
-        uses: shikanime-studio/actions/nix/setup-checks-jobs@v9
+        uses: shikanime-studio/actions/nix/setup-checks-jobs@828331746add6a711dcf500185900c0b5547f273 # v10.0.0
   setup-packages-jobs:
     name: Setup Packages Jobs
     runs-on: ubuntu-latest
@@ -162,8 +162,8 @@ jobs:
             extra-system-features = kvm
           github_access_token: ${{ steps.createGithubAppToken.outputs.token || secrets.GITHUB_TOKEN }}
           install_url: https://releases.nixos.org/nix/nix-2.34.8/install
-      - uses: shikanime-studio/actions/checkout@v9
+      - uses: shikanime-studio/actions/checkout@828331746add6a711dcf500185900c0b5547f273 # v10.0.0
         with:
           github-token: ${{ steps.createGithubAppToken.outputs.token || secrets.GITHUB_TOKEN }}
       - id: setup-packages-jobs
-        uses: shikanime-studio/actions/nix/setup-packages-jobs@v9
+        uses: shikanime-studio/actions/nix/setup-packages-jobs@828331746add6a711dcf500185900c0b5547f273 # v10.0.0
