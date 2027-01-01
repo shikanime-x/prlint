@@ -24,7 +24,7 @@ jobs:
     if: ${{ needs['setup-checks-jobs'].outputs.continue == 'true' }}
     runs-on: ${{ matrix.runner }}
     environment:
-      name: ${{ (github.event_name == 'merge_group' || github.event_name == 'push' || github.ref == 'refs/heads/main') && 'trusted' || 'untrusted' }}
+      name: ${{ (github.event_name == 'merge_group' || github.event_name == 'push' || github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/heads/release-') || startsWith(github.ref, 'refs/tags/v') || startsWith(github.ref, 'refs/tags/0') || startsWith(github.ref, 'refs/tags/1') || startsWith(github.ref, 'refs/tags/2') || startsWith(github.ref, 'refs/tags/3') || startsWith(github.ref, 'refs/tags/4') || startsWith(github.ref, 'refs/tags/5') || startsWith(github.ref, 'refs/tags/6') || startsWith(github.ref, 'refs/tags/7') || startsWith(github.ref, 'refs/tags/8') || startsWith(github.ref, 'refs/tags/9')) && 'trusted' || 'untrusted' }}
       deployment: false
     needs:
       - setup-checks-jobs
@@ -73,7 +73,7 @@ jobs:
     if: ${{ needs['setup-packages-jobs'].outputs.continue == 'true' }}
     runs-on: ${{ matrix.runner }}
     environment:
-      name: ${{ (github.event_name == 'merge_group' || github.event_name == 'push' || github.ref == 'refs/heads/main') && 'trusted' || 'untrusted' }}
+      name: ${{ (github.event_name == 'merge_group' || github.event_name == 'push' || github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/heads/release-') || startsWith(github.ref, 'refs/tags/v') || startsWith(github.ref, 'refs/tags/0') || startsWith(github.ref, 'refs/tags/1') || startsWith(github.ref, 'refs/tags/2') || startsWith(github.ref, 'refs/tags/3') || startsWith(github.ref, 'refs/tags/4') || startsWith(github.ref, 'refs/tags/5') || startsWith(github.ref, 'refs/tags/6') || startsWith(github.ref, 'refs/tags/7') || startsWith(github.ref, 'refs/tags/8') || startsWith(github.ref, 'refs/tags/9')) && 'trusted' || 'untrusted' }}
       deployment: false
     needs:
       - setup-packages-jobs
@@ -121,7 +121,7 @@ jobs:
     name: Setup Checks Jobs
     runs-on: ubuntu-latest
     environment:
-      name: ${{ (github.event_name == 'merge_group' || github.event_name == 'push' || github.ref == 'refs/heads/main') && 'trusted' || 'untrusted' }}
+      name: ${{ (github.event_name == 'merge_group' || github.event_name == 'push' || github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/heads/release-') || startsWith(github.ref, 'refs/tags/v') || startsWith(github.ref, 'refs/tags/0') || startsWith(github.ref, 'refs/tags/1') || startsWith(github.ref, 'refs/tags/2') || startsWith(github.ref, 'refs/tags/3') || startsWith(github.ref, 'refs/tags/4') || startsWith(github.ref, 'refs/tags/5') || startsWith(github.ref, 'refs/tags/6') || startsWith(github.ref, 'refs/tags/7') || startsWith(github.ref, 'refs/tags/8') || startsWith(github.ref, 'refs/tags/9')) && 'trusted' || 'untrusted' }}
       deployment: false
     outputs:
       continue: ${{ steps.setup-checks-jobs.outputs.continue }}
@@ -151,7 +151,7 @@ jobs:
     name: Setup Packages Jobs
     runs-on: ubuntu-latest
     environment:
-      name: ${{ (github.event_name == 'merge_group' || github.event_name == 'push' || github.ref == 'refs/heads/main') && 'trusted' || 'untrusted' }}
+      name: ${{ (github.event_name == 'merge_group' || github.event_name == 'push' || github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/heads/release-') || startsWith(github.ref, 'refs/tags/v') || startsWith(github.ref, 'refs/tags/0') || startsWith(github.ref, 'refs/tags/1') || startsWith(github.ref, 'refs/tags/2') || startsWith(github.ref, 'refs/tags/3') || startsWith(github.ref, 'refs/tags/4') || startsWith(github.ref, 'refs/tags/5') || startsWith(github.ref, 'refs/tags/6') || startsWith(github.ref, 'refs/tags/7') || startsWith(github.ref, 'refs/tags/8') || startsWith(github.ref, 'refs/tags/9')) && 'trusted' || 'untrusted' }}
       deployment: false
     needs:
       - checks
