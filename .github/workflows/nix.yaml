@@ -23,6 +23,9 @@ jobs:
     name: Checks
     if: ${{ needs['setup-checks-jobs'].outputs.continue == 'true' }}
     runs-on: ${{ matrix.runner }}
+    environment:
+      name: ${{ (github.event_name == 'merge_group' || github.event_name == 'push' || github.ref == 'refs/heads/main') && 'trusted' || 'untrusted' }}
+      deployment: false
     needs:
       - setup-checks-jobs
     strategy:
@@ -69,6 +72,9 @@ jobs:
     name: Packages
     if: ${{ needs['setup-packages-jobs'].outputs.continue == 'true' }}
     runs-on: ${{ matrix.runner }}
+    environment:
+      name: ${{ (github.event_name == 'merge_group' || github.event_name == 'push' || github.ref == 'refs/heads/main') && 'trusted' || 'untrusted' }}
+      deployment: false
     needs:
       - setup-packages-jobs
     permissions:
@@ -114,6 +120,9 @@ jobs:
   setup-checks-jobs:
     name: Setup Checks Jobs
     runs-on: ubuntu-latest
+    environment:
+      name: ${{ (github.event_name == 'merge_group' || github.event_name == 'push' || github.ref == 'refs/heads/main') && 'trusted' || 'untrusted' }}
+      deployment: false
     outputs:
       continue: ${{ steps.setup-checks-jobs.outputs.continue }}
       matrix: ${{ steps.setup-checks-jobs.outputs.matrix }}
@@ -141,6 +150,9 @@ jobs:
   setup-packages-jobs:
     name: Setup Packages Jobs
     runs-on: ubuntu-latest
+    environment:
+      name: ${{ (github.event_name == 'merge_group' || github.event_name == 'push' || github.ref == 'refs/heads/main') && 'trusted' || 'untrusted' }}
+      deployment: false
     needs:
       - checks
     outputs:
