@@ -29,7 +29,7 @@ jobs:
       OPERATOR_PRIVATE_KEY: ${{ secrets.OPERATOR_PRIVATE_KEY }}
     uses: $/.github/workflows/nix.yaml
     with:
-      cachix-name: shikanime-studio
+      cachix-name: shikanime
   release:
     if: (startsWith(github.ref, 'refs/tags/v')) || (github.event_name == 'workflow_dispatch' && startsWith(github.event.inputs.ref_name, 'v'))
     needs:
@@ -37,6 +37,9 @@ jobs:
     permissions:
       contents: write
     runs-on: ubuntu-slim
+    environment:
+      name: trusted
+      deployment: false
     steps:
       - id: createGithubAppToken
         continue-on-error: true
