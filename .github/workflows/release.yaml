@@ -1,4 +1,7 @@
 name: Release
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
 permissions:
   contents: read
 "on":
@@ -9,18 +12,25 @@ permissions:
     tags:
       - v?[0-9]+.[0-9]+.[0-9]+*
   workflow_call:
-    secrets:
-      CACHIX_AUTH_TOKEN:
-        required: true
-      OPERATOR_PRIVATE_KEY:
-        required: true
-  workflow_dispatch:
-    inputs:
-      ref_name:
-        description: Tag or branch to release
-        required: true
+  workflow_dispatch: {}
 jobs:
+  merge-queue:
+    name: Merge Queue
+    runs-on: ubuntu-slim
+    permissions:
+      checks: read
+    outputs:
+      built: ${{ steps.status.outputs.passed }}
+    steps:
+      - id: status
+        if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' }}
+        uses: shikanime-labs/actions/status@07bbb0110c87a969e68342f6696ae98a2106219b # v10.1.0
+        with:
+          names: Integration
   nix:
+    if: ${{ needs['merge-queue'].outputs.built != 'true' }}
+    needs:
+      - merge-queue
     permissions:
       contents: read
       packages: write
@@ -31,7 +41,7 @@ jobs:
     with:
       cachix-name: shikanime
   release:
-    if: (startsWith(github.ref, 'refs/tags/v')) || (github.event_name == 'workflow_dispatch' && startsWith(github.event.inputs.ref_name, 'v'))
+    if: startsWith(github.ref, 'refs/tags/v')
     needs:
       - nix
     permissions:
@@ -43,20 +53,20 @@ jobs:
     steps:
       - id: createGithubAppToken
         continue-on-error: true
-        uses: actions/create-github-app-token@v3
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3
         with:
-          app-id: ${{ vars.OPERATOR_APP_ID }}
+          client-id: ${{ vars.OPERATOR_APP_CLIENT_ID }}
           permission-contents: write
           permission-workflows: write
           private-key: ${{ secrets.OPERATOR_PRIVATE_KEY }}
-      - uses: shikanime-studio/actions/nix/setup@v9
+      - uses: shikanime-labs/actions/nix/setup@07bbb0110c87a969e68342f6696ae98a2106219b # v10.1.0
         with:
           github-token: ${{ steps.createGithubAppToken.outputs.token }}
-      - uses: shikanime-studio/actions/checkout@v9
+      - uses: shikanime-labs/actions/checkout@07bbb0110c87a969e68342f6696ae98a2106219b # v10.1.0
         with:
           github-token: ${{ steps.createGithubAppToken.outputs.token }}
-      - uses: shikanime-studio/actions/release@v9
+      - uses: shikanime-labs/actions/release@07bbb0110c87a969e68342f6696ae98a2106219b # v10.1.0
         with:
           github-token: ${{ steps.createGithubAppToken.outputs.token }}
-          ref: ${{ github.ref_name || github.event.inputs.ref_name }}
+          ref: ${{ github.ref_name }}
           repo: ${{ github.repository }}
